@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.mhrahmankwoshik.passwd.PassErrorTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-16T09:36:41" hostname="rootminusone" time="0.024">
+<testsuite name="com.mhrahmankwoshik.passwd.PassErrorTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-16T10:18:47" hostname="rootminusone" time="0.035">
   <properties/>
-  <testcase name="scripts never embed user data and read the passphrase from stdin" classname="com.mhrahmankwoshik.passwd.PassErrorTest" time="0.02"/>
+  <testcase name="scripts never embed user data and read the passphrase from stdin" classname="com.mhrahmankwoshik.passwd.PassErrorTest" time="0.03"/>
   <testcase name="classifies gpg and termux failures" classname="com.mhrahmankwoshik.passwd.PassErrorTest" time="0.004"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>

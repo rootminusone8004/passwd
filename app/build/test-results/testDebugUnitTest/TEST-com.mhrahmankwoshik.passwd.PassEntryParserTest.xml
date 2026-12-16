@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.mhrahmankwoshik.passwd.PassEntryParserTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-16T09:36:41" hostname="rootminusone" time="0.008">
+<testsuite name="com.mhrahmankwoshik.passwd.PassEntryParserTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-16T10:18:47" hostname="rootminusone" time="0.042">
   <properties/>
-  <testcase name="otpauth lines become otp fields" classname="com.mhrahmankwoshik.passwd.PassEntryParserTest" time="0.001"/>
-  <testcase name="otp-only entry and empty entry" classname="com.mhrahmankwoshik.passwd.PassEntryParserTest" time="0.002"/>
+  <testcase name="otpauth lines become otp fields" classname="com.mhrahmankwoshik.passwd.PassEntryParserTest" time="0.007"/>
+  <testcase name="otp-only entry and empty entry" classname="com.mhrahmankwoshik.passwd.PassEntryParserTest" time="0.003"/>
   <testcase name="password keeps leading spaces and colons" classname="com.mhrahmankwoshik.passwd.PassEntryParserTest" time="0.001"/>
-  <testcase name="bare urls and free text become notes" classname="com.mhrahmankwoshik.passwd.PassEntryParserTest" time="0.001"/>
-  <testcase name="windows line endings" classname="com.mhrahmankwoshik.passwd.PassEntryParserTest" time="0.001"/>
+  <testcase name="bare urls and free text become notes" classname="com.mhrahmankwoshik.passwd.PassEntryParserTest" time="0.005"/>
+  <testcase name="windows line endings" classname="com.mhrahmankwoshik.passwd.PassEntryParserTest" time="0.009"/>
   <testcase name="first line is the password and key-value lines become fields" classname="com.mhrahmankwoshik.passwd.PassEntryParserTest" time="0.002"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
