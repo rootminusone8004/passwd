@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">Passwd</string>
+
+    <!-- Lock screen -->
+    <string name="lock_subtitle">Your password store is locked</string>
+    <string name="lock_unlock">Unlock</string>
+    <string name="lock_prompt_title">Unlock Passwd</string>
+    <string name="lock_prompt_subtitle">Use your fingerprint, face or screen lock</string>
+    <string name="lock_open_security_settings">Open security settings</string>
+
+    <!-- Setup -->
+    <string name="setup_title">Set up Passwd</string>
+    <string name="setup_intro">Passwd opens your pass store in Termux for you. Type your GPG master passphrase once here; after that, your fingerprint or screen lock unlocks it.</string>
+    <string name="setup_step_termux">1. Termux</string>
+    <string name="setup_step_install">2. Install pass and let Passwd talk to Termux</string>
+    <string name="setup_step_install_hint">Run these once in Termux. Your GPG key and ~/.password-store must already be set up there (gpg --import, or git clone your store).</string>
+    <string name="setup_step_permission">3. Permission to run commands in Termux</string>
+    <string name="setup_step_store">4. Password store</string>
+    <string name="setup_step_passphrase">5. GPG master passphrase</string>
+    <string name="setup_passphrase_hint">Checked by decrypting one entry in Termux, then encrypted with a key only your fingerprint or screen lock can use. It never leaves this phone.</string>
+    <string name="setup_store_path">Password store path in Termux</string>
+    <string name="setup_test">Test connection</string>
+    <string name="setup_passphrase">Master passphrase</string>
+    <string name="setup_save">Verify &amp; secure</string>
+    <string name="setup_grant">Grant</string>
+    <string name="setup_open_termux">Open Termux</string>
+    <string name="setup_get_termux">Get Termux</string>
+    <string name="setup_secure_prompt_title">Secure your passphrase</string>
+    <string name="setup_secure_prompt_subtitle">Confirm it\'s you to lock the passphrase to this phone</string>
+
+    <!-- Entries -->
+    <string name="entries_title">Passwords</string>
+    <string name="entries_search">Search passwords</string>
+    <string name="entries_empty">No passwords in this store yet.</string>
+    <string name="entries_no_match">Nothing matches your search.</string>
+    <string name="retry">Retry</string>
+    <string name="lock">Lock</string>
+    <string name="settings">Settings</string>
+    <string name="refresh">Refresh</string>
+    <string name="back">Back</string>
+
+    <!-- Entry -->
+    <string name="entry_decrypting">Decrypting in Termux…</string>
+    <string name="entry_empty">This entry is empty.</string>
+    <string name="entry_update_passphrase">Update passphrase</string>
+    <string name="field_copy">Copy</string>
+    <string name="field_reveal">Show or hide</string>
+
+    <!-- Settings -->
+    <string name="settings_store">Password store path</string>
+    <string name="settings_auto_lock">Auto-lock</string>
+    <string name="settings_auto_lock_hint">How long Passwd may stay in the background before it locks</string>
+    <string name="settings_clipboard">Clear clipboard</string>
+    <string name="settings_clipboard_hint">Copied passwords are wiped from the clipboard after</string>
+    <string name="settings_change_passphrase">Change master passphrase</string>
+    <string name="settings_change_passphrase_hint">After changing it with gpg --passwd, or to set up Termux again</string>
+    <string name="settings_forget">Forget master passphrase</string>
+    <string name="settings_forget_hint">Deletes the encrypted passphrase and its key from this phone</string>
+    <string name="settings_forget_confirm">Passwd will forget your master passphrase. Your password store in Termux is not touched. You\'ll need to type the passphrase again to use Passwd.</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="forget">Forget</string>
+    <string name="never">Never</string>
+    <string name="immediately">Immediately</string>
+    <string name="copy_command">Copy command</string>
+
+    <!-- Autofill -->
+    <string name="autofill_title">Fill with Passwd</string>
+    <string name="settings_autofill">Autofill in browsers &amp; apps</string>
+    <string name="settings_autofill_hint">Fill logins from pass in Chrome, Brave, Edge, Firefox and apps. In Chrome also turn on Settings → Autofill services → Autofill using another service.</string>
+    <string name="settings_autofill_on">On: Passwd is your autofill service</string>
+    <string name="settings_autofill_off">Off: tap to choose Passwd as autofill service</string>
+    <string name="settings_autofill_unsupported">Needs Android 8 or newer</string>
+    <string name="autofill_fill">Fill</string>
+    <string name="autofill_leave_empty">Leave empty</string>
+    <string name="autofill_mapping_hint">Pick what goes into each box. Passwd remembers it, so next time a tap fills exactly these, without asking.</string>
+    <string name="settings_remembered">Remembered logins</string>
+    <string name="settings_remembered_hint">Which entry and fields each site or app gets. Only names are stored, never passwords.</string>
+</resources>

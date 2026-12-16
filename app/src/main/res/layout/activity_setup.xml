@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginEnd="8dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/back"
+                android:src="@drawable/ic_arrow_back"
+                android:visibility="gone"
+                app:tint="@color/textPrimary" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/setup_title"
+                android:textColor="@color/primaryOrange"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/setup_intro"
+            android:textColor="@color/textSecondary"
+            android:textSize="14sp" />
+
+        <!-- Step 1: Termux -->
+        <LinearLayout style="@style/SetupCard">
+
+            <TextView
+                style="@style/SetupStepTitle"
+                android:text="@string/setup_step_termux" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <include
+                    android:id="@+id/statusTermux"
+                    layout="@layout/view_status_chip" />
+
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnTermux"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/setup_open_termux"
+                    android:textColor="@color/primaryOrange"
+                    app:cornerRadius="12dp"
+                    app:strokeColor="@color/primaryOrange" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Step 2: install pass, allow external apps -->
+        <LinearLayout style="@style/SetupCard">
+
+            <TextView
+                style="@style/SetupStepTitle"
+                android:text="@string/setup_step_install" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/setup_step_install_hint"
+                android:textColor="@color/textSecondary"
+                android:textSize="12sp" />
+
+            <include
+                android:id="@+id/cmdInstall"
+                layout="@layout/view_command_row" />
+
+            <include
+                android:id="@+id/cmdAllowApps"
+                layout="@layout/view_command_row" />
+        </LinearLayout>
+
+        <!-- Step 3: RUN_COMMAND permission -->
+        <LinearLayout style="@style/SetupCard">
+
+            <TextView
+                style="@style/SetupStepTitle"
+                android:text="@string/setup_step_permission" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <include
+                    android:id="@+id/statusPermission"
+                    layout="@layout/view_status_chip" />
+
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnGrant"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/setup_grant"
+                    android:textColor="@color/primaryOrange"
+                    app:cornerRadius="12dp"
+                    app:strokeColor="@color/primaryOrange" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Step 4: store path + test -->
+        <LinearLayout style="@style/SetupCard">
+
+            <TextView
+                style="@style/SetupStepTitle"
+                android:text="@string/setup_step_store" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilStore"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:hint="@string/setup_store_path"
+                app:boxStrokeColor="@color/primaryOrange"
+                app:hintTextColor="@color/primaryOrangeLight">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etStore"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="monospace"
+                    android:inputType="textUri|textNoSuggestions"
+                    android:textSize="14sp" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tvStoreResult"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textColor="@color/textSecondary"
+                    android:textIsSelectable="true"
+                    android:textSize="12sp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnTest"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="@string/setup_test"
+                    android:textColor="@color/primaryOrange"
+                    app:cornerRadius="12dp"
+                    app:strokeColor="@color/primaryOrange" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Step 5: passphrase -->
+        <LinearLayout style="@style/SetupCard">
+
+            <TextView
+                style="@style/SetupStepTitle"
+                android:text="@string/setup_step_passphrase" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/setup_passphrase_hint"
+                android:textColor="@color/textSecondary"
+                android:textSize="12sp" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilPassphrase"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:hint="@string/setup_passphrase"
+                app:boxStrokeColor="@color/primaryOrange"
+                app:endIconMode="password_toggle"
+                app:hintTextColor="@color/primaryOrangeLight">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etPassphrase"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:importantForAutofill="no"
+                    android:inputType="textPassword"
+                    android:textSize="14sp" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                android:id="@+id/tvPassphraseResult"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textColor="@color/status_red"
+                android:textIsSelectable="true"
+                android:textSize="12sp"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center_vertical|end"
+                android:orientation="horizontal">
+
+                <com.google.android.material.progressindicator.CircularProgressIndicator
+                    android:id="@+id/progress"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="12dp"
+                    android:indeterminate="true"
+                    android:visibility="gone"
+                    app:indicatorColor="@color/primaryOrange"
+                    app:indicatorSize="24dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnSave"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/primaryOrange"
+                    android:text="@string/setup_save"
+                    android:textColor="@color/white"
+                    app:cornerRadius="12dp"
+                    app:icon="@drawable/ic_fingerprint"
+                    app:iconTint="@color/white" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

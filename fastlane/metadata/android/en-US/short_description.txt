@@ -1,0 +1,1 @@
+Open your pass (password-store) passwords in Termux with your fingerprint.

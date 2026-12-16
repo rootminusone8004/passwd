@@ -1,0 +1,127 @@
+plugins {
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.kotlin.android)
+}
+
+def computeVersionCode(String name) {
+    try {
+        def parts = name.tokenize('.')
+        int major = parts.size() > 0 ? parts[0].toInteger() : 1
+        int minor = parts.size() > 1 ? parts[1].toInteger() : 0
+        int patch = parts.size() > 2 ? parts[2].toInteger() : 0
+        return major * 10000 + minor * 100 + patch
+    } catch (Exception e) {
+        return 10001
+    }
+}
+
+def resolveVersionName = { ->
+    if (project.hasProperty('versionName')) {
+        return project.property('versionName').toString()
+    }
+    try {
+        def gitTag = 'git describe --tags --exact-match'.execute().text.trim()
+        if (gitTag.startsWith('v')) {
+            return gitTag.substring(1)
+        }
+    } catch (Exception ignored) {}
+    def changelog = rootProject.file('CHANGELOG.md')
+    if (changelog.exists()) {
+        def match = changelog.text =~ /##\s*\[([0-9]+(?:\.[0-9]+)*)\]/
+        if (match.find()) {
+            return match.group(1)
+        }
+    }
+    return "1.0.0"
+}
+
+def appVersionName = resolveVersionName()
+def appVersionCode = project.hasProperty('versionCode') ?
+    project.property('versionCode').toInteger() :
+    computeVersionCode(appVersionName)
+
+android {
+    namespace 'com.mhrahmankwoshik.passwd'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.mhrahmankwoshik.passwd"
+        minSdk 24
+        targetSdk 34
+        versionCode appVersionCode
+        versionName appVersionName
+
+        resourceConfigurations += ['en']
+    }
+
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
+    }
+
+    packaging {
+        resources {
+            excludes += [
+                '/META-INF/{AL2.0,LGPL2.1}',
+                '/META-INF/*.version'
+            ]
+        }
+    }
+
+    buildFeatures {
+        viewBinding true
+        buildConfig true
+    }
+
+    signingConfigs {
+        release {
+            if (file('release.jks').exists()) {
+                storeFile file('release.jks')
+                storePassword System.getenv("KEYSTORE_PASSWORD") ?: System.getenv("RELEASE_KEYSTORE_PASSWORD") ?: 'passwd'
+                keyAlias System.getenv("KEY_ALIAS") ?: System.getenv("RELEASE_KEY_ALIAS") ?: 'passwd'
+                keyPassword System.getenv("KEY_PASSWORD") ?: System.getenv("RELEASE_KEY_PASSWORD") ?: 'passwd'
+            }
+        }
+    }
+
+    buildTypes {
+        debug {
+            minifyEnabled false
+        }
+        release {
+            if (file('release.jks').exists()) {
+                signingConfig signingConfigs.release
+            } else {
+                signingConfig signingConfigs.debug
+            }
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+}
+
+dependencies {
+    implementation libs.appcompat
+    implementation libs.material
+    implementation libs.activity.ktx
+    implementation libs.constraintlayout
+    implementation libs.biometric
+
+    implementation libs.lifecycle.runtime.ktx
+    implementation libs.lifecycle.process
+
+    implementation libs.coroutines.core
+    implementation libs.coroutines.android
+
+    testImplementation libs.junit
+}

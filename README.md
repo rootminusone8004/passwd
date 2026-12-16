@@ -2,7 +2,7 @@
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-800000.svg)
 &nbsp;&nbsp;
-![release: 0.0.0](https://img.shields.io/badge/release-0.0.0-blue.svg)
+![release: 1.1.0](https://img.shields.io/badge/release-1.1.0-blue.svg)
 
 <img src="fastlane/metadata/android/en-US/images/icon.png" alt="Passwd" width="50">
 
@@ -15,6 +15,8 @@ Typing a long GPG passphrase into `pass` on a phone keyboard gets old fast. Pass
 
 - 👆 Unlock with your fingerprint, face, or screen lock (PIN, pattern, password).
 - 📋 See every entry in your password store, search it, and tap an entry to decrypt it.
+- 🌐 Autofill logins in Chrome, Brave, Edge, Firefox and other browsers and apps.
+- 🧠 Remembers which entry and fields each site gets, so the next fill is a single tap.
 - 👀 Each line becomes a card: tap to copy the password, username, URL, PIN, or anything else.
 - ⏱️ `otpauth://` lines show live one-time codes, computed on the phone.
 - 🧹 Copied secrets are marked sensitive and wiped from the clipboard after 45 seconds.
