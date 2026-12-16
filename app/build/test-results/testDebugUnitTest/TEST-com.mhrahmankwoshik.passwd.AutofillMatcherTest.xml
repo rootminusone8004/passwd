@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.mhrahmankwoshik.passwd.AutofillMatcherTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-11T11:08:32" hostname="rootminusone" time="0.181">
+  <properties/>
+  <testcase name="matches sites by entry name" classname="com.mhrahmankwoshik.passwd.AutofillMatcherTest" time="0.134"/>
+  <testcase name="matches apps by package name" classname="com.mhrahmankwoshik.passwd.AutofillMatcherTest" time="0.024"/>
+  <testcase name="username from fields or entry name" classname="com.mhrahmankwoshik.passwd.AutofillMatcherTest" time="0.012"/>
+  <testcase name="only known browsers are trusted with a web domain" classname="com.mhrahmankwoshik.passwd.AutofillMatcherTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

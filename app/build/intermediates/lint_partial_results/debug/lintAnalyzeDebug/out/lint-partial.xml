@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.7.3" type="partial_results">
+    <map id="UnsafeImplicitIntentLaunch">
+            <map id="actionsSent">
+                    <map id="android.intent.action.VIEW (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/mhrahmankwoshik/passwd/util/TermuxUtils.kt"
+                            line="54"
+                            column="32"
+                            startOffset="2262"
+                            endLine="54"
+                            endColumn="88"
+                            endOffset="2318"/>
+                    </map>
+                    <map id="android.settings.APPLICATION_DETAILS_SETTINGS (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/mhrahmankwoshik/passwd/util/TermuxUtils.kt"
+                            line="38"
+                            column="17"
+                            startOffset="1451"
+                            endLine="38"
+                            endColumn="122"
+                            endOffset="1556"/>
+                    </map>
+                    <map id="android.settings.REQUEST_SET_AUTOFILL_SERVICE (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/mhrahmankwoshik/passwd/autofill/AutofillSupport.kt"
+                            line="29"
+                            column="22"
+                            startOffset="1098"
+                            endLine="29"
+                            endColumn="74"
+                            endOffset="1150"/>
+                    </map>
+                    <map id="android.settings.SECURITY_SETTINGS (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/mhrahmankwoshik/passwd/ui/LockActivity.kt"
+                            line="40"
+                            column="27"
+                            startOffset="1338"
+                            endLine="40"
+                            endColumn="68"
+                            endOffset="1379"/>
+                    </map>
+                    <map id="android.settings.SETTINGS (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/mhrahmankwoshik/passwd/autofill/AutofillSupport.kt"
+                            line="33"
+                            column="35"
+                            startOffset="1327"
+                            endLine="33"
+                            endColumn="67"
+                            endOffset="1359"/>
+                    </map>
+            </map>
+    </map>
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.mhrahmankwoshik.passwd.ui.LockActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <location id="R.style.ShapeAppearance_Circle"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/themes.xml"
+            line="51"
+            column="12"
+            startOffset="2591"
+            endLine="51"
+            endColumn="41"
+            endOffset="2620"/>
+        <entry
+            name="model"
+            string="attr[selectableItemBackgroundBorderless(R),selectableItemBackground(R)],color[customSurfaceElevated(U),customCard(U),white(U),ic_launcher_background(U),primaryOrange(U),textPrimary(U),textSecondary(U),primaryOrangeLight(U),status_amber(U),status_red(U),editTextHintColor(U),primaryOrangeDark(U),customSurfaceDarker(U),orangeAccent(U),customDarkBackground(U),status_green(U)],drawable[bg_circle_icon(U),bg_pill(U),bg_rounded_card(U),ic_arrow_back(U),ic_content_copy(U),ic_fingerprint(U),ic_launcher_background(U),ic_lock(U),ic_refresh(U),ic_search(U),ic_settings(U),ic_visibility(U),ic_visibility_off(U)],id[tvTarget(U),btnClose(U),tilSearch(U),etSearch(U),tvListLabel(U),rvEntries(U),loadingBox(U),tvLoading(U),stateBox(U),tvState(U),btnStateAction(U),tvCount(U),btnRefresh(U),btnSettings(U),btnLock(U),progress(U),btnBack(U),tvTitle(U),tvPath(U),rvFields(U),tvLockMessage(U),btnUnlock(U),btnSecuritySettings(U),etStore(U),btnSaveStore(U),rowAutoLock(U),tvAutoLock(U),rowClipboard(U),tvClipboard(U),rowAutofill(U),tvAutofill(U),rowChangePassphrase(U),rowForget(U),tvVersion(U),statusTermux(U),btnTermux(U),cmdInstall(U),cmdAllowApps(U),statusPermission(U),btnGrant(U),tilStore(D),tvStoreResult(U),btnTest(U),tilPassphrase(U),etPassphrase(U),tvPassphraseResult(U),btnSave(U),tvSubtitle(U),tvInitial(U),tvName(U),tvFolder(U),tvLabel(U),tvValue(U),btnReveal(U),btnCopy(U),otpProgress(U),tvCommand(U),vDot(U),tvStatus(U)],layout[activity_autofill(U),activity_entries(U),activity_entry(U),activity_lock(U),activity_settings(U),activity_setup(U),view_status_chip(U),view_command_row(U),autofill_item(U),item_entry(U),item_field(U)],mipmap[ic_launcher(U),ic_launcher_round(U),ic_launcher_foreground(U)],string[app_name(U),autofill_title(U),cancel(U),entries_search(U),entries_title(U),refresh(U),settings(U),lock(U),retry(U),back(U),entry_decrypting(U),lock_subtitle(U),lock_unlock(U),lock_open_security_settings(U),settings_store(U),save(U),settings_auto_lock(U),settings_auto_lock_hint(U),settings_clipboard(U),settings_clipboard_hint(U),settings_autofill(U),settings_autofill_hint(U),settings_change_passphrase(U),settings_change_passphrase_hint(U),settings_forget(U),settings_forget_hint(U),setup_title(U),setup_intro(U),setup_step_termux(U),setup_open_termux(U),setup_step_install(U),setup_step_install_hint(U),setup_step_permission(U),setup_grant(U),setup_step_store(U),setup_store_path(U),setup_test(U),setup_step_passphrase(U),setup_passphrase_hint(U),setup_passphrase(U),setup_save(U),field_reveal(U),field_copy(U),copy_command(U),lock_prompt_title(U),lock_prompt_subtitle(U),setup_get_termux(U),setup_secure_prompt_title(U),setup_secure_prompt_subtitle(U),entries_empty(U),entries_no_match(U),entry_empty(U),entry_update_passphrase(U),settings_forget_confirm(U),forget(U),never(U),immediately(U),settings_autofill_on(U),settings_autofill_off(U),settings_autofill_unsupported(U)],style[Theme_Passwd(U),BarIconButton(U),Widget_Material3_TextInputLayout_OutlinedBox(R),Widget_Material3_Button_TextButton(R),SettingsRow(U),SettingsTitle(U),Widget_Material3_TextInputLayout_OutlinedBox_Dense(R),SettingsHint(U),SetupCard(U),SetupStepTitle(U),Widget_Material3_Button_OutlinedButton(R),Theme_Material3_Dark_NoActionBar(R),CustomBottomSheetDialogTheme(U),CustomMaterialAlertDialogTheme(U),ThemeOverlay_Material3_BottomSheetDialog(R),CustomBottomSheetStyle(U),Widget_Material3_BottomSheet_Modal(R),ShapeAppearance_RoundedTop(U),ThemeOverlay_Material3_MaterialAlertDialog(R),ShapeAppearance_Material3_Corner_Large(R),ShapeAppearance_Circle(D)],xml[data_extraction_rules(U),autofill_service(U)];12^2,13^2,14^3,15^4,16^4,17^4,18^5,19^4,1a^4,1b^4,1c^4,1d^4,1e^4,5a^69^6^7^6a^15^a5^1b^a6^6b^8^14^4^17,5b^6c^6^8^6d^1a^a5^6e^1c^6f^19^9^6b^1b^a6^14^70^4,5c^71^15^a5^6^8^6f^19^9^72^14^70^4,5d^12^6^19^68^7^73^8^14^a^74^4^17^75^9^a7,5e^71^15^a5^6e^6^a8^76^a9^aa^77^4^78^79^ab^9^7a^7b^7c^7d^7e^7f^80^b^81^c,5f^0^71^15^7^82^6^83^8^ac^84^ad^60^85^ae^86^87^61^88^89^8a^8b^9^a6^8c^8d^8e^8f^b^90^4^17,60^13^12^7,61^14^e^9^0^93^16^8,62^3^66^7^8,63^14^1^12^d^4^7^8,64^14^1^9^7^0^91^1d^8^92^16^6^e,65^18^67,66^18^67,a4^af^6^4^d^f^10^3^7^2^8^b0^b1,a5^0^7,a8^14^1,a9^7,ab^8,ac^14,ad^7,b0^b2^b3,b1^b6^3^7,b3^b4^3^b5,b5^b7;;;"/>
+    </map>
+
+</incidents>

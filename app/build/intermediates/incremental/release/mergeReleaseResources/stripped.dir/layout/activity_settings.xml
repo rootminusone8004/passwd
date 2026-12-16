@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                style="@style/BarIconButton"
+                android:contentDescription="@string/back"
+                android:src="@drawable/ic_arrow_back" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="@string/settings"
+                android:textColor="@color/primaryOrange"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Store path -->
+        <LinearLayout
+            style="@style/SettingsRow"
+            android:foreground="@null">
+
+            <TextView
+                style="@style/SettingsTitle"
+                android:text="@string/settings_store" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.Material3.TextInputLayout.OutlinedBox.Dense"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    app:boxStrokeColor="@color/primaryOrange"
+                    app:hintEnabled="false">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etStore"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="monospace"
+                        android:inputType="textUri|textNoSuggestions"
+                        android:textSize="14sp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnSaveStore"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:backgroundTint="@color/primaryOrange"
+                    android:text="@string/save"
+                    android:textColor="@color/white"
+                    app:cornerRadius="12dp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/rowAutoLock"
+            style="@style/SettingsRow">
+
+            <TextView
+                style="@style/SettingsTitle"
+                android:text="@string/settings_auto_lock" />
+
+            <TextView
+                style="@style/SettingsHint"
+                android:text="@string/settings_auto_lock_hint" />
+
+            <TextView
+                android:id="@+id/tvAutoLock"
+                style="@style/SettingsHint"
+                android:layout_marginTop="6dp"
+                android:textColor="@color/primaryOrangeLight"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/rowClipboard"
+            style="@style/SettingsRow">
+
+            <TextView
+                style="@style/SettingsTitle"
+                android:text="@string/settings_clipboard" />
+
+            <TextView
+                style="@style/SettingsHint"
+                android:text="@string/settings_clipboard_hint" />
+
+            <TextView
+                android:id="@+id/tvClipboard"
+                style="@style/SettingsHint"
+                android:layout_marginTop="6dp"
+                android:textColor="@color/primaryOrangeLight"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/rowAutofill"
+            style="@style/SettingsRow">
+
+            <TextView
+                style="@style/SettingsTitle"
+                android:text="@string/settings_autofill" />
+
+            <TextView
+                style="@style/SettingsHint"
+                android:text="@string/settings_autofill_hint" />
+
+            <TextView
+                android:id="@+id/tvAutofill"
+                style="@style/SettingsHint"
+                android:layout_marginTop="6dp"
+                android:textColor="@color/primaryOrangeLight"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/rowChangePassphrase"
+            style="@style/SettingsRow">
+
+            <TextView
+                style="@style/SettingsTitle"
+                android:text="@string/settings_change_passphrase" />
+
+            <TextView
+                style="@style/SettingsHint"
+                android:text="@string/settings_change_passphrase_hint" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/rowForget"
+            style="@style/SettingsRow">
+
+            <TextView
+                style="@style/SettingsTitle"
+                android:text="@string/settings_forget"
+                android:textColor="@color/status_red" />
+
+            <TextView
+                style="@style/SettingsHint"
+                android:text="@string/settings_forget_hint" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvVersion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center"
+            android:textColor="@color/editTextHintColor"
+            android:textSize="12sp" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

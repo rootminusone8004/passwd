@@ -1,0 +1,519 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.7.3" type="incidents">
+
+    <incident
+        id="OldTargetApi"
+        severity="warning"
+        message="Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details.">
+        <fix-replace
+            description="Update targetSdkVersion to 36"
+            oldString="34"
+            replacement="36"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="50"
+            column="9"
+            startOffset="1448"
+            endLine="50"
+            endColumn="21"
+            endOffset="1460"/>
+    </incident>
+
+    <incident
+        id="SdCardPath"
+        severity="warning"
+        message="Do not hardcode &quot;`/data/`&quot;; use `Context.getFilesDir().getPath()` instead">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/mhrahmankwoshik/passwd/termux/TermuxRunner.kt"
+            line="51"
+            column="58"
+            startOffset="2235"
+            endLine="51"
+            endColumn="98"
+            endOffset="2275"/>
+    </incident>
+
+    <incident
+        id="SdCardPath"
+        severity="warning"
+        message="Do not hardcode &quot;`/data/`&quot;; use `Context.getFilesDir().getPath()` instead">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/mhrahmankwoshik/passwd/termux/TermuxRunner.kt"
+            line="54"
+            column="61"
+            startOffset="2522"
+            endLine="54"
+            endColumn="93"
+            endOffset="2554"/>
+    </incident>
+
+    <incident
+        id="SdCardPath"
+        severity="warning"
+        message="Do not hardcode &quot;`/data/`&quot;; use `Context.getFilesDir().getPath()` instead">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/mhrahmankwoshik/passwd/termux/TermuxScripts.kt"
+            line="16"
+            column="22"
+            startOffset="641"
+            endLine="16"
+            endColumn="58"
+            endOffset="677"/>
+    </incident>
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of com.android.application than 8.7.3 is available: 9.5.3">
+        <fix-replace
+            description="Change to 9.5.3"
+            family="Update versions"
+            oldString="8.7.3"
+            replacement="9.5.3"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/passwd/gradle/libs.versions.toml"
+            line="2"
+            column="7"
+            startOffset="17"
+            endLine="2"
+            endColumn="14"
+            endOffset="24"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.appcompat:appcompat than 1.7.0 is available: 1.8.0">
+        <fix-replace
+            description="Change to 1.8.0"
+            family="Update versions"
+            oldString="1.7.0"
+            replacement="1.8.0"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/passwd/gradle/libs.versions.toml"
+            line="5"
+            column="13"
+            startOffset="72"
+            endLine="5"
+            endColumn="20"
+            endOffset="79"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of com.google.android.material:material than 1.12.0 is available: 1.14.0">
+        <fix-replace
+            description="Change to 1.14.0"
+            family="Update versions"
+            oldString="1.12.0"
+            replacement="1.14.0"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/passwd/gradle/libs.versions.toml"
+            line="6"
+            column="12"
+            startOffset="91"
+            endLine="6"
+            endColumn="20"
+            endOffset="99"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.activity:activity-ktx than 1.9.3 is available: 1.13.0">
+        <fix-replace
+            description="Change to 1.13.0"
+            family="Update versions"
+            oldString="1.9.3"
+            replacement="1.13.0"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/passwd/gradle/libs.versions.toml"
+            line="7"
+            column="12"
+            startOffset="111"
+            endLine="7"
+            endColumn="19"
+            endOffset="118"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.constraintlayout:constraintlayout than 2.2.0 is available: 2.2.2">
+        <fix-replace
+            description="Change to 2.2.2"
+            family="Update versions"
+            oldString="2.2.0"
+            replacement="2.2.2"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/passwd/gradle/libs.versions.toml"
+            line="8"
+            column="20"
+            startOffset="138"
+            endLine="8"
+            endColumn="27"
+            endOffset="145"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-process than 2.8.7 is available: 2.11.1">
+        <fix-replace
+            description="Change to 2.11.1"
+            family="Update versions"
+            oldString="2.8.7"
+            replacement="2.11.1"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/passwd/gradle/libs.versions.toml"
+            line="9"
+            column="13"
+            startOffset="158"
+            endLine="9"
+            endColumn="20"
+            endOffset="165"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.8.7 is available: 2.11.1">
+        <fix-replace
+            description="Change to 2.11.1"
+            family="Update versions"
+            oldString="2.8.7"
+            replacement="2.11.1"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/passwd/gradle/libs.versions.toml"
+            line="9"
+            column="13"
+            startOffset="158"
+            endLine="9"
+            endColumn="20"
+            endOffset="165"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.biometric:biometric than 1.1.0 is available: 1.4.0">
+        <fix-replace
+            description="Change to 1.4.0"
+            family="Update versions"
+            oldString="1.1.0"
+            replacement="1.4.0"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/passwd/gradle/libs.versions.toml"
+            line="11"
+            column="13"
+            startOffset="199"
+            endLine="11"
+            endColumn="20"
+            endOffset="206"/>
+    </incident>
+
+    <incident
+        id="DiscouragedApi"
+        severity="warning"
+        message="Should not restrict activity to fixed orientation. This may not be suitable for different form factors, causing the app to be letterboxed.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*manifest*0}"
+            line="32"
+            column="13"
+            startOffset="1223"
+            endLine="32"
+            endColumn="49"
+            endOffset="1259"/>
+    </incident>
+
+    <incident
+        id="DiscouragedApi"
+        severity="warning"
+        message="Should not restrict activity to fixed orientation. This may not be suitable for different form factors, causing the app to be letterboxed.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*manifest*0}"
+            line="42"
+            column="13"
+            startOffset="1597"
+            endLine="42"
+            endColumn="49"
+            endOffset="1633"/>
+    </incident>
+
+    <incident
+        id="DiscouragedApi"
+        severity="warning"
+        message="Should not restrict activity to fixed orientation. This may not be suitable for different form factors, causing the app to be letterboxed.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*manifest*0}"
+            line="48"
+            column="13"
+            startOffset="1807"
+            endLine="48"
+            endColumn="49"
+            endOffset="1843"/>
+    </incident>
+
+    <incident
+        id="DiscouragedApi"
+        severity="warning"
+        message="Should not restrict activity to fixed orientation. This may not be suitable for different form factors, causing the app to be letterboxed.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*manifest*0}"
+            line="54"
+            column="13"
+            startOffset="2015"
+            endLine="54"
+            endColumn="49"
+            endOffset="2051"/>
+    </incident>
+
+    <incident
+        id="DiscouragedApi"
+        severity="warning"
+        message="Should not restrict activity to fixed orientation. This may not be suitable for different form factors, causing the app to be letterboxed.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*manifest*0}"
+            line="59"
+            column="13"
+            startOffset="2171"
+            endLine="59"
+            endColumn="49"
+            endOffset="2207"/>
+    </incident>
+
+    <incident
+        id="DiscouragedApi"
+        severity="warning"
+        message="Should not restrict activity to fixed orientation. This may not be suitable for different form factors, causing the app to be letterboxed.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*manifest*0}"
+            line="67"
+            column="13"
+            startOffset="2507"
+            endLine="67"
+            endColumn="49"
+            endOffset="2543"/>
+    </incident>
+
+    <incident
+        id="NotifyDataSetChanged"
+        severity="warning"
+        message="It will always be more efficient to use more specific change events if you can. Rely on `notifyDataSetChanged` as a last resort.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/mhrahmankwoshik/passwd/ui/EntryActivity.kt"
+            line="131"
+            column="9"
+            startOffset="5401"
+            endLine="131"
+            endColumn="31"
+            endOffset="5423"/>
+    </incident>
+
+    <incident
+        id="VectorPath"
+        severity="warning"
+        message="Very long vector path (2088 characters), which is bad for performance. Considering reducing precision, removing minor details or rasterizing vector.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/drawable/ic_fingerprint.xml"
+            line="8"
+            column="27"
+            startOffset="259"
+            endLine="8"
+            endColumn="2115"
+            endOffset="2347"/>
+    </incident>
+
+    <incident
+        id="VectorPath"
+        severity="warning"
+        message="Very long vector path (908 characters), which is bad for performance. Considering reducing precision, removing minor details or rasterizing vector.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/drawable/ic_settings.xml"
+            line="8"
+            column="27"
+            startOffset="259"
+            endLine="8"
+            endColumn="935"
+            endOffset="1167"/>
+    </incident>
+
+    <incident
+        id="TypographyDashes"
+        severity="warning"
+        message="Replace &quot;--&quot; with an &quot;em dash&quot; character (—, &amp;#8212;) ?">
+        <fix-replace
+            description="Replace with —"
+            oldString="--"
+            replacement="—"
+            priority="0"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="16"
+            column="44"
+            startOffset="884"
+            endLine="16"
+            endColumn="174"
+            endOffset="1014"/>
+    </incident>
+
+    <incident
+        id="TypographyDashes"
+        severity="warning"
+        message="Replace &quot;--&quot; with an &quot;em dash&quot; character (—, &amp;#8212;) ?">
+        <fix-replace
+            description="Replace with —"
+            oldString="--"
+            replacement="—"
+            priority="0"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="56"
+            column="52"
+            startOffset="3402"
+            endLine="56"
+            endColumn="114"
+            endOffset="3464"/>
+    </incident>
+
+    <incident
+        id="IconLauncherShape"
+        severity="warning"
+        message="Launcher icons should not fill every pixel of their square region; see the design guide for details">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/mipmap-hdpi/ic_launcher.png"/>
+    </incident>
+
+    <incident
+        id="IconLauncherShape"
+        severity="warning"
+        message="Launcher icons should not fill every pixel of their square region; see the design guide for details">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/mipmap-xhdpi/ic_launcher.png"/>
+    </incident>
+
+    <incident
+        id="IconLauncherShape"
+        severity="warning"
+        message="Launcher icons should not fill every pixel of their square region; see the design guide for details">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/mipmap-xxhdpi/ic_launcher.png"/>
+    </incident>
+
+    <incident
+        id="IconLauncherShape"
+        severity="warning"
+        message="Launcher icons should not fill every pixel of their square region; see the design guide for details">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/mipmap-xxxhdpi/ic_launcher.png"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/mhrahmankwoshik/passwd/ui/SettingsActivity.kt"
+            line="62"
+            column="34"
+            startOffset="2701"
+            endLine="62"
+            endColumn="113"
+            endOffset="2780"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/mhrahmankwoshik/passwd/ui/SettingsActivity.kt"
+            line="62"
+            column="35"
+            startOffset="2702"
+            endLine="62"
+            endColumn="42"
+            endOffset="2709"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/mhrahmankwoshik/passwd/ui/SettingsActivity.kt"
+            line="62"
+            column="69"
+            startOffset="2736"
+            endLine="62"
+            endColumn="112"
+            endOffset="2779"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/mhrahmankwoshik/passwd/ui/SetupActivity.kt"
+            line="91"
+            column="39"
+            startOffset="3895"
+            endLine="91"
+            endColumn="53"
+            endOffset="3909"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/mhrahmankwoshik/passwd/ui/SetupActivity.kt"
+            line="97"
+            column="50"
+            startOffset="4213"
+            endLine="97"
+            endColumn="88"
+            endOffset="4251"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/mhrahmankwoshik/passwd/ui/SetupActivity.kt"
+            line="97"
+            column="51"
+            startOffset="4214"
+            endLine="97"
+            endColumn="57"
+            endOffset="4220"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/mhrahmankwoshik/passwd/ui/SetupActivity.kt"
+            line="97"
+            column="77"
+            startOffset="4240"
+            endLine="97"
+            endColumn="87"
+            endOffset="4250"/>
+    </incident>
+
+</incidents>

@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "com.mhrahmankwoshik.passwd.app-mergeReleaseResources-36:/layout/autofill_item.xml",
+        "source": "com.mhrahmankwoshik.passwd.app-main-39:/layout/autofill_item.xml"
+    },
+    {
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-mergeReleaseResources-36:/layout/activity_lock.xml",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/layout/activity_lock.xml"
+    },
+    {
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-mergeReleaseResources-36:/layout/item_entry.xml",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/layout/item_entry.xml"
+    },
+    {
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-mergeReleaseResources-36:/layout/item_field.xml",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/layout/item_field.xml"
+    },
+    {
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-mergeReleaseResources-36:/layout/activity_entries.xml",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/layout/activity_entries.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.passwd.app-mergeReleaseResources-36:/layout/activity_settings.xml",
+        "source": "com.mhrahmankwoshik.passwd.app-main-39:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-mergeReleaseResources-36:/layout/view_status_chip.xml",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/layout/view_status_chip.xml"
+    },
+    {
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-mergeReleaseResources-36:/layout/activity_entry.xml",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/layout/activity_entry.xml"
+    },
+    {
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-mergeReleaseResources-36:/layout/view_command_row.xml",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/layout/view_command_row.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.passwd.app-mergeReleaseResources-36:/layout/activity_autofill.xml",
+        "source": "com.mhrahmankwoshik.passwd.app-main-39:/layout/activity_autofill.xml"
+    },
+    {
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-mergeReleaseResources-36:/layout/activity_settings.xml",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-mergeReleaseResources-36:/layout/activity_setup.xml",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/layout/activity_setup.xml"
+    }
+]
