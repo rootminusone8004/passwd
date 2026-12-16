@@ -2,6 +2,10 @@
 
 All notable changes to the **Passwd** project will be documented in this file.
 
+## [1.2.1] - 2026-12-16
+### Fixed
+- **Icon from a website**: A `url:` line written as a pattern, like `*google.com/*`, `*.google.com` or `https://*.google.com/*`, now gives the site (`google.com`). Anything after the domain (a path, `?query` or `#fragment`) is ignored too.
+
 ## [1.2.0] - 2026-12-16
 ### Added
 - **Entry icons**:

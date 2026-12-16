@@ -47,9 +47,16 @@ class FaviconFetcher(context: Context) {
         private const val TIMEOUT_MS = 60_000L
         private val HOST = Regex("^[a-z0-9]([a-z0-9-]{0,62}\\.)+[a-z]{2,63}$")
 
-        /** "URL: https://www.github.com/login" → "github.com"; null for anything that isn't a host. */
+        // "https://www.github.com/login" → "github.com". Wildcard patterns work too: a `*` before
+        // or after the host, as in "*.google.com" or "google.com/" followed by `*`, gives
+        // "google.com". Null for anything that isn't a host.
         fun hostOf(text: String): String? {
-            val host = AutofillMatcher.normalizeDomain(text.trim().substringAfter("://").substringBefore('/').substringAfterLast('@'))
+            val authority = text.trim().substringAfter("://")
+                .split('/', '?', '#').first()
+                .substringAfterLast('@')
+                .replace("*", "")
+                .trimStart('.')
+            val host = AutofillMatcher.normalizeDomain(authority)
             return host.takeIf { HOST.matches(it) && ".." !in it }
         }
     }
