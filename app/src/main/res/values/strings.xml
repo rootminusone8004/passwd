@@ -76,4 +76,7 @@
     <string name="autofill_mapping_hint">Pick what goes into each box. Passwd remembers it, so next time a tap fills exactly these, without asking.</string>
     <string name="settings_remembered">Remembered logins</string>
     <string name="settings_remembered_hint">Which entry and fields each site or app gets. Only names are stored, never passwords.</string>
+    <string name="icon_search_apps">Search apps</string>
+    <string name="icon_change">Change icon</string>
+    <string name="icon_website_hint">Termux downloads the icon from this site with curl. Passwd itself stays offline.</string>
 </resources>

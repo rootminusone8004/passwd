@@ -9,10 +9,12 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.core.widget.NestedScrollView;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
 import com.google.android.material.button.MaterialButton;
+import com.google.android.material.checkbox.MaterialCheckBox;
 import com.google.android.material.textfield.TextInputEditText;
 import com.google.android.material.textfield.TextInputLayout;
 import com.mhrahmankwoshik.passwd.R;
@@ -25,16 +27,28 @@ public final class ActivityAutofillBinding implements ViewBinding {
   private final LinearLayout rootView;
 
   @NonNull
+  public final LinearLayout boxContainer;
+
+  @NonNull
   public final ImageButton btnClose;
 
   @NonNull
+  public final MaterialButton btnFill;
+
+  @NonNull
   public final MaterialButton btnStateAction;
+
+  @NonNull
+  public final MaterialCheckBox cbRemember;
 
   @NonNull
   public final TextInputEditText etSearch;
 
   @NonNull
   public final LinearLayout loadingBox;
+
+  @NonNull
+  public final NestedScrollView mappingPanel;
 
   @NonNull
   public final RecyclerView rvEntries;
@@ -52,27 +66,38 @@ public final class ActivityAutofillBinding implements ViewBinding {
   public final TextView tvLoading;
 
   @NonNull
+  public final TextView tvMappingTitle;
+
+  @NonNull
   public final TextView tvState;
 
   @NonNull
   public final TextView tvTarget;
 
-  private ActivityAutofillBinding(@NonNull LinearLayout rootView, @NonNull ImageButton btnClose,
-      @NonNull MaterialButton btnStateAction, @NonNull TextInputEditText etSearch,
-      @NonNull LinearLayout loadingBox, @NonNull RecyclerView rvEntries,
-      @NonNull LinearLayout stateBox, @NonNull TextInputLayout tilSearch,
-      @NonNull TextView tvListLabel, @NonNull TextView tvLoading, @NonNull TextView tvState,
+  private ActivityAutofillBinding(@NonNull LinearLayout rootView,
+      @NonNull LinearLayout boxContainer, @NonNull ImageButton btnClose,
+      @NonNull MaterialButton btnFill, @NonNull MaterialButton btnStateAction,
+      @NonNull MaterialCheckBox cbRemember, @NonNull TextInputEditText etSearch,
+      @NonNull LinearLayout loadingBox, @NonNull NestedScrollView mappingPanel,
+      @NonNull RecyclerView rvEntries, @NonNull LinearLayout stateBox,
+      @NonNull TextInputLayout tilSearch, @NonNull TextView tvListLabel,
+      @NonNull TextView tvLoading, @NonNull TextView tvMappingTitle, @NonNull TextView tvState,
       @NonNull TextView tvTarget) {
     this.rootView = rootView;
+    this.boxContainer = boxContainer;
     this.btnClose = btnClose;
+    this.btnFill = btnFill;
     this.btnStateAction = btnStateAction;
+    this.cbRemember = cbRemember;
     this.etSearch = etSearch;
     this.loadingBox = loadingBox;
+    this.mappingPanel = mappingPanel;
     this.rvEntries = rvEntries;
     this.stateBox = stateBox;
     this.tilSearch = tilSearch;
     this.tvListLabel = tvListLabel;
     this.tvLoading = tvLoading;
+    this.tvMappingTitle = tvMappingTitle;
     this.tvState = tvState;
     this.tvTarget = tvTarget;
   }
@@ -104,15 +129,33 @@ public final class ActivityAutofillBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      id = R.id.boxContainer;
+      LinearLayout boxContainer = ViewBindings.findChildViewById(rootView, id);
+      if (boxContainer == null) {
+        break missingId;
+      }
+
       id = R.id.btnClose;
       ImageButton btnClose = ViewBindings.findChildViewById(rootView, id);
       if (btnClose == null) {
         break missingId;
       }
 
+      id = R.id.btnFill;
+      MaterialButton btnFill = ViewBindings.findChildViewById(rootView, id);
+      if (btnFill == null) {
+        break missingId;
+      }
+
       id = R.id.btnStateAction;
       MaterialButton btnStateAction = ViewBindings.findChildViewById(rootView, id);
       if (btnStateAction == null) {
+        break missingId;
+      }
+
+      id = R.id.cbRemember;
+      MaterialCheckBox cbRemember = ViewBindings.findChildViewById(rootView, id);
+      if (cbRemember == null) {
         break missingId;
       }
 
@@ -125,6 +168,12 @@ public final class ActivityAutofillBinding implements ViewBinding {
       id = R.id.loadingBox;
       LinearLayout loadingBox = ViewBindings.findChildViewById(rootView, id);
       if (loadingBox == null) {
+        break missingId;
+      }
+
+      id = R.id.mappingPanel;
+      NestedScrollView mappingPanel = ViewBindings.findChildViewById(rootView, id);
+      if (mappingPanel == null) {
         break missingId;
       }
 
@@ -158,6 +207,12 @@ public final class ActivityAutofillBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.tvMappingTitle;
+      TextView tvMappingTitle = ViewBindings.findChildViewById(rootView, id);
+      if (tvMappingTitle == null) {
+        break missingId;
+      }
+
       id = R.id.tvState;
       TextView tvState = ViewBindings.findChildViewById(rootView, id);
       if (tvState == null) {
@@ -170,9 +225,9 @@ public final class ActivityAutofillBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityAutofillBinding((LinearLayout) rootView, btnClose, btnStateAction,
-          etSearch, loadingBox, rvEntries, stateBox, tilSearch, tvListLabel, tvLoading, tvState,
-          tvTarget);
+      return new ActivityAutofillBinding((LinearLayout) rootView, boxContainer, btnClose, btnFill,
+          btnStateAction, cbRemember, etSearch, loadingBox, mappingPanel, rvEntries, stateBox,
+          tilSearch, tvListLabel, tvLoading, tvMappingTitle, tvState, tvTarget);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

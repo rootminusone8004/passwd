@@ -138,6 +138,26 @@
         </LinearLayout>
 
         <LinearLayout
+            android:id="@+id/rowRemembered"
+            style="@style/SettingsRow">
+
+            <TextView
+                style="@style/SettingsTitle"
+                android:text="@string/settings_remembered" />
+
+            <TextView
+                style="@style/SettingsHint"
+                android:text="@string/settings_remembered_hint" />
+
+            <TextView
+                android:id="@+id/tvRemembered"
+                style="@style/SettingsHint"
+                android:layout_marginTop="6dp"
+                android:textColor="@color/primaryOrangeLight"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
             android:id="@+id/rowChangePassphrase"
             style="@style/SettingsRow">
 

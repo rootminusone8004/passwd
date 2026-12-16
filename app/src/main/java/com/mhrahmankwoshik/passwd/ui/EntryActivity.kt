@@ -2,6 +2,7 @@ package com.mhrahmankwoshik.passwd.ui
 
 import android.content.Intent
 import android.os.Bundle
+import android.util.TypedValue
 import android.view.HapticFeedbackConstants
 import android.view.LayoutInflater
 import android.view.View
@@ -14,6 +15,7 @@ import androidx.recyclerview.widget.RecyclerView
 import com.mhrahmankwoshik.passwd.R
 import com.mhrahmankwoshik.passwd.databinding.ActivityEntryBinding
 import com.mhrahmankwoshik.passwd.databinding.ItemFieldBinding
+import com.mhrahmankwoshik.passwd.icons.EntryIcons
 import com.mhrahmankwoshik.passwd.pass.OtpAuth
 import com.mhrahmankwoshik.passwd.pass.PassClient
 import com.mhrahmankwoshik.passwd.pass.PassEntryParser
@@ -33,6 +35,10 @@ class EntryActivity : SecureActivity() {
     private lateinit var binding: ActivityEntryBinding
     private lateinit var entry: String
     private val adapter = FieldsAdapter { field, value -> copy(field, value) }
+    private val icons by lazy { EntryIcons.get(this) }
+    private val iconPicker = IconPicker(this) { binding.icon.bind(entry, icons) }
+    /** The entry's `url:` field once decrypted, to offer that site's icon. */
+    private var site: String? = null
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -42,6 +48,15 @@ class EntryActivity : SecureActivity() {
 
         binding.tvTitle.text = StoreListing.name(entry)
         binding.tvPath.text = entry
+        binding.icon.bind(entry, icons)
+        binding.icon.root.apply {
+            contentDescription = getString(R.string.icon_change)
+            foreground = getDrawable(TypedValue().also {
+                theme.resolveAttribute(android.R.attr.selectableItemBackgroundBorderless, it, true)
+            }.resourceId)
+            setOnClickListener { iconPicker.show(entry, site) }
+        }
+        lifecycleScope.launch { icons.load(); binding.icon.bind(entry, icons) }
         binding.btnBack.setOnClickListener { finish() }
         binding.btnLock.setOnClickListener { lockNow() }
         binding.rvFields.layoutManager = LinearLayoutManager(this)
@@ -75,6 +90,7 @@ class EntryActivity : SecureActivity() {
             when (result) {
                 is PassResult.Success -> {
                     val fields = PassEntryParser.parse(result.value)
+                    site = fields.firstOrNull { it.kind == PassField.Kind.URL }?.value
                     if (fields.isEmpty()) showState(getString(R.string.entry_empty), null, null)
                     adapter.submit(fields)
                 }

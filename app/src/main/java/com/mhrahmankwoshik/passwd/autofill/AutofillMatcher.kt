@@ -27,7 +27,7 @@ object AutofillMatcher {
         "org.mozilla.fennec_fdroid", "io.github.forkmaintainers.iceraven", "org.torproject.torbrowser"
     )
 
-    private val GENERIC_PACKAGE_WORDS = setOf(
+    internal val GENERIC_PACKAGE_WORDS = setOf(
         "com", "org", "net", "io", "app", "apps", "android", "mobile", "client", "www", "co", "de", "uk",
         "me", "inc", "beta", "debug", "lite", "free", "pro", "release", "main", "official", "google"
     )

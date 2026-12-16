@@ -24,6 +24,7 @@ import com.mhrahmankwoshik.passwd.autofill.FillPlan
 import com.mhrahmankwoshik.passwd.autofill.RememberedLogins
 import com.mhrahmankwoshik.passwd.databinding.ActivityAutofillBinding
 import com.mhrahmankwoshik.passwd.databinding.ItemBoxMappingBinding
+import com.mhrahmankwoshik.passwd.icons.EntryIcons
 import com.mhrahmankwoshik.passwd.pass.PassClient
 import com.mhrahmankwoshik.passwd.pass.PassEntryParser
 import com.mhrahmankwoshik.passwd.pass.PassField
@@ -54,7 +55,8 @@ class AutofillActivity : SecureActivity() {
     private var allEntries: List<String> = emptyList()
     private var matchingEntries: List<String> = emptyList()
     private var busy = false
-    private val adapter = EntriesAdapter { entry -> decrypt(entry) }
+    private val icons by lazy { EntryIcons.get(this) }
+    private val adapter by lazy { EntriesAdapter(icons) { entry -> decrypt(entry) } }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -69,6 +71,7 @@ class AutofillActivity : SecureActivity() {
         binding.btnClose.setOnClickListener { finish() }
         binding.rvEntries.layoutManager = LinearLayoutManager(this)
         binding.rvEntries.adapter = adapter
+        lifecycleScope.launch { icons.load(); adapter.refreshIcons() }
         binding.etSearch.doAfterTextChanged { render() }
 
         if (savedInstanceState == null) {

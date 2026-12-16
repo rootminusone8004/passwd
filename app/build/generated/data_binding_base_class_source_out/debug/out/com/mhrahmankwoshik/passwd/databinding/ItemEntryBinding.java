@@ -20,19 +20,19 @@ public final class ItemEntryBinding implements ViewBinding {
   private final LinearLayout rootView;
 
   @NonNull
-  public final TextView tvFolder;
+  public final ViewEntryIconBinding icon;
 
   @NonNull
-  public final TextView tvInitial;
+  public final TextView tvFolder;
 
   @NonNull
   public final TextView tvName;
 
-  private ItemEntryBinding(@NonNull LinearLayout rootView, @NonNull TextView tvFolder,
-      @NonNull TextView tvInitial, @NonNull TextView tvName) {
+  private ItemEntryBinding(@NonNull LinearLayout rootView, @NonNull ViewEntryIconBinding icon,
+      @NonNull TextView tvFolder, @NonNull TextView tvName) {
     this.rootView = rootView;
+    this.icon = icon;
     this.tvFolder = tvFolder;
-    this.tvInitial = tvInitial;
     this.tvName = tvName;
   }
 
@@ -63,15 +63,16 @@ public final class ItemEntryBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      id = R.id.icon;
+      View icon = ViewBindings.findChildViewById(rootView, id);
+      if (icon == null) {
+        break missingId;
+      }
+      ViewEntryIconBinding binding_icon = ViewEntryIconBinding.bind(icon);
+
       id = R.id.tvFolder;
       TextView tvFolder = ViewBindings.findChildViewById(rootView, id);
       if (tvFolder == null) {
-        break missingId;
-      }
-
-      id = R.id.tvInitial;
-      TextView tvInitial = ViewBindings.findChildViewById(rootView, id);
-      if (tvInitial == null) {
         break missingId;
       }
 
@@ -81,7 +82,7 @@ public final class ItemEntryBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ItemEntryBinding((LinearLayout) rootView, tvFolder, tvInitial, tvName);
+      return new ItemEntryBinding((LinearLayout) rootView, binding_icon, tvFolder, tvName);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

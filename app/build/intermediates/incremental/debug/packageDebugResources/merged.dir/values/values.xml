@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:ns1="http://schemas.android.com/tools">
+    <array name="avatar_colors">
+        <item>#D84315</item>
+        <item>#C62828</item>
+        <item>#AD1457</item>
+        <item>#6A1B9A</item>
+        <item>#4527A0</item>
+        <item>#1565C0</item>
+        <item>#00838F</item>
+        <item>#2E7D32</item>
+        <item>#9E6A00</item>
+        <item>#5D4037</item>
+    </array>
     <color name="customCard">#363636</color>
     <color name="customDarkBackground">#2C2C2C</color>
     <color name="customSurfaceDarker">#1E1E1E</color>
@@ -17,6 +29,9 @@
     <color name="textSecondary">#BDBDBD</color>
     <color name="white">#FFFFFFFF</color>
     <string name="app_name">Passwd</string>
+    <string name="autofill_fill">Fill</string>
+    <string name="autofill_leave_empty">Leave empty</string>
+    <string name="autofill_mapping_hint">Pick what goes into each box. Passwd remembers it, so next time a tap fills exactly these, without asking.</string>
     <string name="autofill_title">Fill with Passwd</string>
     <string name="back">Back</string>
     <string name="cancel">Cancel</string>
@@ -31,6 +46,9 @@
     <string name="field_copy">Copy</string>
     <string name="field_reveal">Show or hide</string>
     <string name="forget">Forget</string>
+    <string name="icon_change">Change icon</string>
+    <string name="icon_search_apps">Search apps</string>
+    <string name="icon_website_hint">Termux downloads the icon from this site with curl. Passwd itself stays offline.</string>
     <string name="immediately">Immediately</string>
     <string name="lock">Lock</string>
     <string name="lock_open_security_settings">Open security settings</string>
@@ -57,6 +75,8 @@
     <string name="settings_forget">Forget master passphrase</string>
     <string name="settings_forget_confirm">Passwd will forget your master passphrase. Your password store in Termux is not touched. You\'ll need to type the passphrase again to use Passwd.</string>
     <string name="settings_forget_hint">Deletes the encrypted passphrase and its key from this phone</string>
+    <string name="settings_remembered">Remembered logins</string>
+    <string name="settings_remembered_hint">Which entry and fields each site or app gets. Only names are stored, never passwords.</string>
     <string name="settings_store">Password store path</string>
     <string name="setup_get_termux">Get Termux</string>
     <string name="setup_grant">Grant</string>

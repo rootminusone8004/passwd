@@ -2,7 +2,7 @@
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-800000.svg)
 &nbsp;&nbsp;
-![release: 1.1.0](https://img.shields.io/badge/release-1.1.0-blue.svg)
+![release: 1.2.0](https://img.shields.io/badge/release-1.2.0-blue.svg)
 
 <img src="fastlane/metadata/android/en-US/images/icon.png" alt="Passwd" width="50">
 
@@ -21,7 +21,8 @@ Typing a long GPG passphrase into `pass` on a phone keyboard gets old fast. Pass
 - ⏱️ `otpauth://` lines show live one-time codes, computed on the phone.
 - 🧹 Copied secrets are marked sensitive and wiped from the clipboard after 45 seconds.
 - 🔒 Locks itself when you leave the app; screenshots and the recents preview are blocked.
-- 📶 No internet permission. Nothing leaves your phone.
+- 🖼️ Entry icons from your installed apps, a picture, or the site itself. Long-press an entry to change its icon.
+- 📶 No internet permission. Nothing leaves your phone, except a site icon you ask Termux to download.
 
 Passwd doesn't replace `pass`. It runs `pass show` in Termux, so your store, your GPG key, and your git sync all stay exactly as they are.
 

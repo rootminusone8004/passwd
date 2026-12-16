@@ -48,6 +48,9 @@ public final class ActivitySettingsBinding implements ViewBinding {
   public final LinearLayout rowForget;
 
   @NonNull
+  public final LinearLayout rowRemembered;
+
+  @NonNull
   public final TextView tvAutoLock;
 
   @NonNull
@@ -57,14 +60,18 @@ public final class ActivitySettingsBinding implements ViewBinding {
   public final TextView tvClipboard;
 
   @NonNull
+  public final TextView tvRemembered;
+
+  @NonNull
   public final TextView tvVersion;
 
   private ActivitySettingsBinding(@NonNull NestedScrollView rootView, @NonNull ImageButton btnBack,
       @NonNull MaterialButton btnSaveStore, @NonNull TextInputEditText etStore,
       @NonNull LinearLayout rowAutoLock, @NonNull LinearLayout rowAutofill,
       @NonNull LinearLayout rowChangePassphrase, @NonNull LinearLayout rowClipboard,
-      @NonNull LinearLayout rowForget, @NonNull TextView tvAutoLock, @NonNull TextView tvAutofill,
-      @NonNull TextView tvClipboard, @NonNull TextView tvVersion) {
+      @NonNull LinearLayout rowForget, @NonNull LinearLayout rowRemembered,
+      @NonNull TextView tvAutoLock, @NonNull TextView tvAutofill, @NonNull TextView tvClipboard,
+      @NonNull TextView tvRemembered, @NonNull TextView tvVersion) {
     this.rootView = rootView;
     this.btnBack = btnBack;
     this.btnSaveStore = btnSaveStore;
@@ -74,9 +81,11 @@ public final class ActivitySettingsBinding implements ViewBinding {
     this.rowChangePassphrase = rowChangePassphrase;
     this.rowClipboard = rowClipboard;
     this.rowForget = rowForget;
+    this.rowRemembered = rowRemembered;
     this.tvAutoLock = tvAutoLock;
     this.tvAutofill = tvAutofill;
     this.tvClipboard = tvClipboard;
+    this.tvRemembered = tvRemembered;
     this.tvVersion = tvVersion;
   }
 
@@ -155,6 +164,12 @@ public final class ActivitySettingsBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.rowRemembered;
+      LinearLayout rowRemembered = ViewBindings.findChildViewById(rootView, id);
+      if (rowRemembered == null) {
+        break missingId;
+      }
+
       id = R.id.tvAutoLock;
       TextView tvAutoLock = ViewBindings.findChildViewById(rootView, id);
       if (tvAutoLock == null) {
@@ -173,6 +188,12 @@ public final class ActivitySettingsBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.tvRemembered;
+      TextView tvRemembered = ViewBindings.findChildViewById(rootView, id);
+      if (tvRemembered == null) {
+        break missingId;
+      }
+
       id = R.id.tvVersion;
       TextView tvVersion = ViewBindings.findChildViewById(rootView, id);
       if (tvVersion == null) {
@@ -181,7 +202,7 @@ public final class ActivitySettingsBinding implements ViewBinding {
 
       return new ActivitySettingsBinding((NestedScrollView) rootView, btnBack, btnSaveStore,
           etStore, rowAutoLock, rowAutofill, rowChangePassphrase, rowClipboard, rowForget,
-          tvAutoLock, tvAutofill, tvClipboard, tvVersion);
+          rowRemembered, tvAutoLock, tvAutofill, tvClipboard, tvRemembered, tvVersion);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

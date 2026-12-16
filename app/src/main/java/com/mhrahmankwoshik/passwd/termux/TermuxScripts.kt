@@ -50,4 +50,52 @@ object TermuxScripts {
         export PASSWORD_STORE_GPG_OPTS="$GPG_OPTS"
         pass show -- "${'$'}2" >/dev/null
     """.trimIndent()
+
+    const val EXIT_CURL_MISSING = 4
+    const val EXIT_NO_ICON = 5
+
+    /**
+     * Downloads a site's icon and prints it as base64: the apple-touch icon, then the icons the home
+     * page declares, then /favicon.ico. HTTPS only, small files only, and only files that start like
+     * a PNG, ICO, GIF, JPEG or WebP. Passwd has no network access of its own; Termux does this, and
+     * only when asked. Args: host name (checked by the caller).
+     */
+    val FAVICON = """
+        export PATH="/data/data/com.termux/files/usr/bin:${'$'}PATH"
+        command -v curl >/dev/null 2>&1 || { echo "curl is not installed in Termux. Run: pkg install curl" >&2; exit $EXIT_CURL_MISSING; }
+        set -f
+        site="${'$'}1"
+        tmp="${'$'}(mktemp)" || exit 1
+        trap 'rm -f "${'$'}tmp" "${'$'}tmp.html"' EXIT
+        fetch() {
+          curl -fsSL --proto '=https' --proto-redir '=https' --max-time 10 --max-redirs 5 \
+            --max-filesize "${'$'}2" -A 'Mozilla/5.0 (Linux; Android) Passwd' -o "${'$'}3" -- "${'$'}1" 2>/dev/null
+        }
+        try_icon() {
+          fetch "${'$'}1" 60000 "${'$'}tmp" && [ -s "${'$'}tmp" ] || return 1
+          case "${'$'}(head -c 4 "${'$'}tmp" | od -An -tx1 | tr -d ' \n')" in
+            89504e47*|00000100*|47494638*|ffd8ff*|52494646*) base64 -w0 "${'$'}tmp"; exit 0 ;;
+          esac
+          return 1
+        }
+        try_icon "https://${'$'}site/apple-touch-icon.png"
+        try_icon "https://${'$'}site/apple-touch-icon-precomposed.png"
+        if fetch "https://${'$'}site/" 1048576 "${'$'}tmp.html"; then
+          hrefs="${'$'}(grep -io '<link[^>]*>' "${'$'}tmp.html" | grep -iE 'rel=["'"'"']?[^>]*icon' |
+            grep -ioE 'href=["'"'"'][^"'"'"']*' | sed -E 's/^[hH][rR][eE][fF]=.//; s/&amp;/\&/g' | head -n 6)"
+          for href in ${'$'}hrefs; do
+            case "${'$'}href" in
+              https://*) url="${'$'}href" ;;
+              //*) url="https:${'$'}href" ;;
+              /*) url="https://${'$'}site${'$'}href" ;;
+              http:*|data:*|*:*) continue ;;
+              *) url="https://${'$'}site/${'$'}href" ;;
+            esac
+            try_icon "${'$'}url"
+          done
+        fi
+        try_icon "https://${'$'}site/favicon.ico"
+        echo "No icon found on ${'$'}site" >&2
+        exit $EXIT_NO_ICON
+    """.trimIndent()
 }

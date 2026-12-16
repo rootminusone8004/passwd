@@ -1,5 +1,6 @@
 R_DEF: Internal format may change without notice
 local
+array avatar_colors
 color customCard
 color customDarkBackground
 color customSurfaceDarker
@@ -29,9 +30,12 @@ drawable ic_search
 drawable ic_settings
 drawable ic_visibility
 drawable ic_visibility_off
+id actvOption
+id boxContainer
 id btnBack
 id btnClose
 id btnCopy
+id btnFill
 id btnGrant
 id btnLock
 id btnRefresh
@@ -44,12 +48,19 @@ id btnStateAction
 id btnTermux
 id btnTest
 id btnUnlock
+id cbRemember
 id cmdAllowApps
 id cmdInstall
+id etFilter
 id etPassphrase
 id etSearch
 id etStore
+id icon
+id ivApp
+id ivIcon
 id loadingBox
+id lvApps
+id mappingPanel
 id otpProgress
 id progress
 id rowAutoLock
@@ -57,6 +68,7 @@ id rowAutofill
 id rowChangePassphrase
 id rowClipboard
 id rowForget
+id rowRemembered
 id rvEntries
 id rvFields
 id stateBox
@@ -65,8 +77,11 @@ id statusTermux
 id tilPassphrase
 id tilSearch
 id tilStore
+id tvApp
 id tvAutoLock
 id tvAutofill
+id tvBox
+id tvBoxHint
 id tvClipboard
 id tvCommand
 id tvCount
@@ -76,9 +91,11 @@ id tvLabel
 id tvListLabel
 id tvLoading
 id tvLockMessage
+id tvMappingTitle
 id tvName
 id tvPassphraseResult
 id tvPath
+id tvRemembered
 id tvState
 id tvStatus
 id tvStoreResult
@@ -95,14 +112,21 @@ layout activity_lock
 layout activity_settings
 layout activity_setup
 layout autofill_item
+layout dialog_app_picker
+layout item_app_choice
+layout item_box_mapping
 layout item_entry
 layout item_field
 layout view_command_row
+layout view_entry_icon
 layout view_status_chip
 mipmap ic_launcher
 mipmap ic_launcher_foreground
 mipmap ic_launcher_round
 string app_name
+string autofill_fill
+string autofill_leave_empty
+string autofill_mapping_hint
 string autofill_title
 string back
 string cancel
@@ -117,6 +141,9 @@ string entry_update_passphrase
 string field_copy
 string field_reveal
 string forget
+string icon_change
+string icon_search_apps
+string icon_website_hint
 string immediately
 string lock
 string lock_open_security_settings
@@ -143,6 +170,8 @@ string settings_clipboard_hint
 string settings_forget
 string settings_forget_confirm
 string settings_forget_hint
+string settings_remembered
+string settings_remembered_hint
 string settings_store
 string setup_get_termux
 string setup_grant

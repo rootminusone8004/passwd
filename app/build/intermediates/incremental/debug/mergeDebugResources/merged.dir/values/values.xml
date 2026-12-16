@@ -4,6 +4,18 @@
         <item>Pixel 4</item>
         <item>Pixel 4 XL</item>
     </string-array>
+    <array name="avatar_colors">
+        <item>#D84315</item>
+        <item>#C62828</item>
+        <item>#AD1457</item>
+        <item>#6A1B9A</item>
+        <item>#4527A0</item>
+        <item>#1565C0</item>
+        <item>#00838F</item>
+        <item>#2E7D32</item>
+        <item>#9E6A00</item>
+        <item>#5D4037</item>
+    </array>
     <string-array name="crypto_fingerprint_fallback_prefixes">
     </string-array>
     <string-array name="crypto_fingerprint_fallback_vendors">
@@ -2029,6 +2041,9 @@
     <string name="androidx_startup" translatable="false">androidx.startup</string>
     <string name="app_name">Passwd</string>
     <string name="appbar_scrolling_view_behavior" translatable="false">com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior</string>
+    <string name="autofill_fill">Fill</string>
+    <string name="autofill_leave_empty">Leave empty</string>
+    <string name="autofill_mapping_hint">Pick what goes into each box. Passwd remembers it, so next time a tap fills exactly these, without asking.</string>
     <string name="autofill_title">Fill with Passwd</string>
     <string name="back">Back</string>
     <string name="bottom_sheet_behavior" translatable="false">com.google.android.material.bottomsheet.BottomSheetBehavior</string>
@@ -2080,7 +2095,10 @@
     <string name="generic_error_no_keyguard">This device does not support PIN, pattern, or password.</string>
     <string name="generic_error_user_canceled">Authentication canceled by user.</string>
     <string name="hide_bottom_view_on_scroll_behavior" translatable="false">com.google.android.material.behavior.HideBottomViewOnScrollBehavior</string>
+    <string name="icon_change">Change icon</string>
     <string description="Content description for an icon that appears in the title area of a dialog" name="icon_content_description">Dialog Icon</string>
+    <string name="icon_search_apps">Search apps</string>
+    <string name="icon_website_hint">Termux downloads the icon from this site with curl. Passwd itself stays offline.</string>
     <string name="immediately">Immediately</string>
     <string name="item_view_role_description">Tab</string>
     <string name="lock">Lock</string>
@@ -2225,6 +2243,8 @@
     <string name="settings_forget">Forget master passphrase</string>
     <string name="settings_forget_confirm">Passwd will forget your master passphrase. Your password store in Termux is not touched. You\'ll need to type the passphrase again to use Passwd.</string>
     <string name="settings_forget_hint">Deletes the encrypted passphrase and its key from this phone</string>
+    <string name="settings_remembered">Remembered logins</string>
+    <string name="settings_remembered_hint">Which entry and fields each site or app gets. Only names are stored, never passwords.</string>
     <string name="settings_store">Password store path</string>
     <string name="setup_get_termux">Get Termux</string>
     <string name="setup_grant">Grant</string>

@@ -1,8 +1,8 @@
 1<?xml version="1.0" encoding="utf-8"?>
 2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
 3    package="com.mhrahmankwoshik.passwd"
-4    android:versionCode="10000"
-5    android:versionName="1.0.0" >
+4    android:versionCode="10100"
+5    android:versionName="1.1.0" >
 6
 7    <uses-sdk
 8        android:minSdkVersion="24"
@@ -15,227 +15,238 @@
 13
 14    <!-- Package visibility for Termux on Android 11+ -->
 15    <queries>
-15-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:13:5-15:15
+15-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:13:5-20:15
 16        <package android:name="com.termux" />
 16-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:14:9-46
 16-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:14:18-43
-17    </queries>
-18
-19    <uses-permission android:name="android.permission.USE_BIOMETRIC" /> <!-- suppress DeprecatedClassUsageInspection -->
-19-->[androidx.biometric:biometric:1.1.0] /home/rootminusone/.gradle/caches/8.12/transforms/5db8c247943bd1a8c84e26409f0bb131/transformed/biometric-1.1.0/AndroidManifest.xml:24:5-72
-19-->[androidx.biometric:biometric:1.1.0] /home/rootminusone/.gradle/caches/8.12/transforms/5db8c247943bd1a8c84e26409f0bb131/transformed/biometric-1.1.0/AndroidManifest.xml:24:22-69
-20    <uses-permission android:name="android.permission.USE_FINGERPRINT" />
-20-->[androidx.biometric:biometric:1.1.0] /home/rootminusone/.gradle/caches/8.12/transforms/5db8c247943bd1a8c84e26409f0bb131/transformed/biometric-1.1.0/AndroidManifest.xml:27:5-74
-20-->[androidx.biometric:biometric:1.1.0] /home/rootminusone/.gradle/caches/8.12/transforms/5db8c247943bd1a8c84e26409f0bb131/transformed/biometric-1.1.0/AndroidManifest.xml:27:22-71
-21
-22    <permission
-22-->[androidx.core:core:1.13.0] /home/rootminusone/.gradle/caches/8.12/transforms/b29c5f59ac30cd19a7233d1c5241d307/transformed/core-1.13.0/AndroidManifest.xml:22:5-24:47
-23        android:name="com.mhrahmankwoshik.passwd.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-23-->[androidx.core:core:1.13.0] /home/rootminusone/.gradle/caches/8.12/transforms/b29c5f59ac30cd19a7233d1c5241d307/transformed/core-1.13.0/AndroidManifest.xml:23:9-81
-24        android:protectionLevel="signature" />
-24-->[androidx.core:core:1.13.0] /home/rootminusone/.gradle/caches/8.12/transforms/b29c5f59ac30cd19a7233d1c5241d307/transformed/core-1.13.0/AndroidManifest.xml:24:9-44
-25
-26    <uses-permission android:name="com.mhrahmankwoshik.passwd.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
-26-->[androidx.core:core:1.13.0] /home/rootminusone/.gradle/caches/8.12/transforms/b29c5f59ac30cd19a7233d1c5241d307/transformed/core-1.13.0/AndroidManifest.xml:26:5-97
-26-->[androidx.core:core:1.13.0] /home/rootminusone/.gradle/caches/8.12/transforms/b29c5f59ac30cd19a7233d1c5241d307/transformed/core-1.13.0/AndroidManifest.xml:26:22-94
+17        <!-- Installed apps' icons beside matching entries (no network: no favicons) -->
+18        <intent>
+18-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:16:9-19:18
+19            <action android:name="android.intent.action.MAIN" />
+19-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:17:13-65
+19-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:17:21-62
+20
+21            <category android:name="android.intent.category.LAUNCHER" />
+21-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:18:13-73
+21-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:18:23-70
+22        </intent>
+23    </queries>
+24
+25    <uses-permission android:name="android.permission.USE_BIOMETRIC" /> <!-- suppress DeprecatedClassUsageInspection -->
+25-->[androidx.biometric:biometric:1.1.0] /home/rootminusone/.gradle/caches/8.12/transforms/5db8c247943bd1a8c84e26409f0bb131/transformed/biometric-1.1.0/AndroidManifest.xml:24:5-72
+25-->[androidx.biometric:biometric:1.1.0] /home/rootminusone/.gradle/caches/8.12/transforms/5db8c247943bd1a8c84e26409f0bb131/transformed/biometric-1.1.0/AndroidManifest.xml:24:22-69
+26    <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+26-->[androidx.biometric:biometric:1.1.0] /home/rootminusone/.gradle/caches/8.12/transforms/5db8c247943bd1a8c84e26409f0bb131/transformed/biometric-1.1.0/AndroidManifest.xml:27:5-74
+26-->[androidx.biometric:biometric:1.1.0] /home/rootminusone/.gradle/caches/8.12/transforms/5db8c247943bd1a8c84e26409f0bb131/transformed/biometric-1.1.0/AndroidManifest.xml:27:22-71
 27
-28    <application
-28-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:17:5-92:19
-29        android:name="com.mhrahmankwoshik.passwd.PasswdApp"
-29-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:18:9-34
-30        android:allowBackup="false"
-30-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:19:9-36
-31        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
-31-->[androidx.core:core:1.13.0] /home/rootminusone/.gradle/caches/8.12/transforms/b29c5f59ac30cd19a7233d1c5241d307/transformed/core-1.13.0/AndroidManifest.xml:28:18-86
-32        android:dataExtractionRules="@xml/data_extraction_rules"
-32-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:20:9-65
-33        android:debuggable="true"
-34        android:extractNativeLibs="false"
-35        android:fullBackupContent="false"
-35-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:21:9-42
-36        android:icon="@mipmap/ic_launcher"
-36-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:22:9-43
-37        android:label="@string/app_name"
-37-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:23:9-41
-38        android:roundIcon="@mipmap/ic_launcher_round"
-38-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:24:9-54
-39        android:supportsRtl="true"
-39-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:25:9-35
-40        android:theme="@style/Theme.Passwd" >
-40-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:26:9-44
-41        <activity
-41-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:29:9-37:20
-42            android:name="com.mhrahmankwoshik.passwd.ui.LockActivity"
-42-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:30:13-44
-43            android:exported="true"
-43-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:31:13-36
-44            android:screenOrientation="portrait" >
-44-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:32:13-49
-45            <intent-filter>
-45-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:33:13-36:29
-46                <action android:name="android.intent.action.MAIN" />
-46-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:34:17-69
-46-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:34:25-66
-47
-48                <category android:name="android.intent.category.LAUNCHER" />
-48-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:35:17-77
-48-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:35:27-74
-49            </intent-filter>
-50        </activity>
-51        <activity
-51-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:39:9-43:58
-52            android:name="com.mhrahmankwoshik.passwd.ui.SetupActivity"
-52-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:40:13-45
-53            android:exported="false"
-53-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:41:13-37
-54            android:screenOrientation="portrait"
-54-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:42:13-49
-55            android:windowSoftInputMode="adjustResize" />
-55-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:43:13-55
-56        <activity
-56-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:45:9-49:58
-57            android:name="com.mhrahmankwoshik.passwd.ui.EntriesActivity"
-57-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:46:13-47
-58            android:exported="false"
-58-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:47:13-37
-59            android:screenOrientation="portrait"
-59-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:48:13-49
-60            android:windowSoftInputMode="adjustResize" />
-60-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:49:13-55
-61        <activity
-61-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:51:9-54:52
-62            android:name="com.mhrahmankwoshik.passwd.ui.EntryActivity"
-62-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:52:13-45
-63            android:exported="false"
-63-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:53:13-37
-64            android:screenOrientation="portrait" />
-64-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:54:13-49
-65        <activity
-65-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:56:9-60:58
-66            android:name="com.mhrahmankwoshik.passwd.ui.SettingsActivity"
-66-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:57:13-48
-67            android:exported="false"
-67-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:58:13-37
-68            android:screenOrientation="portrait"
-68-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:59:13-49
-69            android:windowSoftInputMode="adjustResize" />
-69-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:60:13-55
-70
-71        <!-- Opened by an autofill suggestion: unlock, pick, decrypt, fill -->
-72        <activity
-72-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:63:9-70:36
-73            android:name="com.mhrahmankwoshik.passwd.ui.AutofillActivity"
-73-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:64:13-48
-74            android:excludeFromRecents="true"
-74-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:65:13-46
-75            android:exported="false"
-75-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:66:13-37
-76            android:screenOrientation="portrait"
-76-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:67:13-49
-77            android:taskAffinity=""
-77-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:68:13-36
-78            android:windowSoftInputMode="adjustResize" />
-78-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:69:13-55
-79
-80        <!-- Fills pass logins in browsers and apps (Android 8+) -->
-81        <service
-81-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:73:9-85:19
-82            android:name="com.mhrahmankwoshik.passwd.autofill.PasswdAutofillService"
-82-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:74:13-59
-83            android:exported="true"
-83-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:75:13-36
-84            android:label="@string/app_name"
-84-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:76:13-45
-85            android:permission="android.permission.BIND_AUTOFILL_SERVICE" >
-85-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:77:13-74
-86            <intent-filter>
-86-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:79:13-81:29
-87                <action android:name="android.service.autofill.AutofillService" />
-87-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:80:17-83
-87-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:80:25-80
-88            </intent-filter>
-89
-90            <meta-data
-90-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:82:13-84:60
-91                android:name="android.autofill"
-91-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:83:17-48
-92                android:resource="@xml/autofill_service" />
-92-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:84:17-57
-93        </service>
-94
-95        <!-- Receives `pass` output from Termux through our own PendingIntent only -->
-96        <receiver
-96-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:88:9-90:40
-97            android:name="com.mhrahmankwoshik.passwd.termux.TermuxResultReceiver"
-97-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:89:13-56
-98            android:exported="false" />
-98-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:90:13-37
-99
-100        <provider
-100-->[androidx.emoji2:emoji2:1.3.0] /home/rootminusone/.gradle/caches/8.12/transforms/4b416e7d3e56bfa6514bc8d04ae4ee6f/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
-101            android:name="androidx.startup.InitializationProvider"
-101-->[androidx.emoji2:emoji2:1.3.0] /home/rootminusone/.gradle/caches/8.12/transforms/4b416e7d3e56bfa6514bc8d04ae4ee6f/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
-102            android:authorities="com.mhrahmankwoshik.passwd.androidx-startup"
-102-->[androidx.emoji2:emoji2:1.3.0] /home/rootminusone/.gradle/caches/8.12/transforms/4b416e7d3e56bfa6514bc8d04ae4ee6f/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
-103            android:exported="false" >
-103-->[androidx.emoji2:emoji2:1.3.0] /home/rootminusone/.gradle/caches/8.12/transforms/4b416e7d3e56bfa6514bc8d04ae4ee6f/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
-104            <meta-data
-104-->[androidx.emoji2:emoji2:1.3.0] /home/rootminusone/.gradle/caches/8.12/transforms/4b416e7d3e56bfa6514bc8d04ae4ee6f/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
-105                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-105-->[androidx.emoji2:emoji2:1.3.0] /home/rootminusone/.gradle/caches/8.12/transforms/4b416e7d3e56bfa6514bc8d04ae4ee6f/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
-106                android:value="androidx.startup" />
-106-->[androidx.emoji2:emoji2:1.3.0] /home/rootminusone/.gradle/caches/8.12/transforms/4b416e7d3e56bfa6514bc8d04ae4ee6f/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
-107            <meta-data
-107-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/rootminusone/.gradle/caches/8.12/transforms/fb3870cdd1ae65b711e16240a7d8d607/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
-108                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-108-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/rootminusone/.gradle/caches/8.12/transforms/fb3870cdd1ae65b711e16240a7d8d607/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
-109                android:value="androidx.startup" />
-109-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/rootminusone/.gradle/caches/8.12/transforms/fb3870cdd1ae65b711e16240a7d8d607/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+28    <permission
+28-->[androidx.core:core:1.13.0] /home/rootminusone/.gradle/caches/8.12/transforms/b29c5f59ac30cd19a7233d1c5241d307/transformed/core-1.13.0/AndroidManifest.xml:22:5-24:47
+29        android:name="com.mhrahmankwoshik.passwd.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+29-->[androidx.core:core:1.13.0] /home/rootminusone/.gradle/caches/8.12/transforms/b29c5f59ac30cd19a7233d1c5241d307/transformed/core-1.13.0/AndroidManifest.xml:23:9-81
+30        android:protectionLevel="signature" />
+30-->[androidx.core:core:1.13.0] /home/rootminusone/.gradle/caches/8.12/transforms/b29c5f59ac30cd19a7233d1c5241d307/transformed/core-1.13.0/AndroidManifest.xml:24:9-44
+31
+32    <uses-permission android:name="com.mhrahmankwoshik.passwd.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+32-->[androidx.core:core:1.13.0] /home/rootminusone/.gradle/caches/8.12/transforms/b29c5f59ac30cd19a7233d1c5241d307/transformed/core-1.13.0/AndroidManifest.xml:26:5-97
+32-->[androidx.core:core:1.13.0] /home/rootminusone/.gradle/caches/8.12/transforms/b29c5f59ac30cd19a7233d1c5241d307/transformed/core-1.13.0/AndroidManifest.xml:26:22-94
+33
+34    <application
+34-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:22:5-97:19
+35        android:name="com.mhrahmankwoshik.passwd.PasswdApp"
+35-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:23:9-34
+36        android:allowBackup="false"
+36-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:24:9-36
+37        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+37-->[androidx.core:core:1.13.0] /home/rootminusone/.gradle/caches/8.12/transforms/b29c5f59ac30cd19a7233d1c5241d307/transformed/core-1.13.0/AndroidManifest.xml:28:18-86
+38        android:dataExtractionRules="@xml/data_extraction_rules"
+38-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:25:9-65
+39        android:debuggable="true"
+40        android:extractNativeLibs="false"
+41        android:fullBackupContent="false"
+41-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:26:9-42
+42        android:icon="@mipmap/ic_launcher"
+42-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:27:9-43
+43        android:label="@string/app_name"
+43-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:28:9-41
+44        android:roundIcon="@mipmap/ic_launcher_round"
+44-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:29:9-54
+45        android:supportsRtl="true"
+45-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:30:9-35
+46        android:theme="@style/Theme.Passwd" >
+46-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:31:9-44
+47        <activity
+47-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:34:9-42:20
+48            android:name="com.mhrahmankwoshik.passwd.ui.LockActivity"
+48-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:35:13-44
+49            android:exported="true"
+49-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:36:13-36
+50            android:screenOrientation="portrait" >
+50-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:37:13-49
+51            <intent-filter>
+51-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:38:13-41:29
+52                <action android:name="android.intent.action.MAIN" />
+52-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:17:13-65
+52-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:17:21-62
+53
+54                <category android:name="android.intent.category.LAUNCHER" />
+54-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:18:13-73
+54-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:18:23-70
+55            </intent-filter>
+56        </activity>
+57        <activity
+57-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:44:9-48:58
+58            android:name="com.mhrahmankwoshik.passwd.ui.SetupActivity"
+58-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:45:13-45
+59            android:exported="false"
+59-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:46:13-37
+60            android:screenOrientation="portrait"
+60-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:47:13-49
+61            android:windowSoftInputMode="adjustResize" />
+61-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:48:13-55
+62        <activity
+62-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:50:9-54:58
+63            android:name="com.mhrahmankwoshik.passwd.ui.EntriesActivity"
+63-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:51:13-47
+64            android:exported="false"
+64-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:52:13-37
+65            android:screenOrientation="portrait"
+65-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:53:13-49
+66            android:windowSoftInputMode="adjustResize" />
+66-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:54:13-55
+67        <activity
+67-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:56:9-59:52
+68            android:name="com.mhrahmankwoshik.passwd.ui.EntryActivity"
+68-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:57:13-45
+69            android:exported="false"
+69-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:58:13-37
+70            android:screenOrientation="portrait" />
+70-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:59:13-49
+71        <activity
+71-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:61:9-65:58
+72            android:name="com.mhrahmankwoshik.passwd.ui.SettingsActivity"
+72-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:62:13-48
+73            android:exported="false"
+73-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:63:13-37
+74            android:screenOrientation="portrait"
+74-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:64:13-49
+75            android:windowSoftInputMode="adjustResize" />
+75-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:65:13-55
+76
+77        <!-- Opened by an autofill suggestion: unlock, pick, decrypt, fill -->
+78        <activity
+78-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:68:9-75:36
+79            android:name="com.mhrahmankwoshik.passwd.ui.AutofillActivity"
+79-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:69:13-48
+80            android:excludeFromRecents="true"
+80-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:70:13-46
+81            android:exported="false"
+81-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:71:13-37
+82            android:screenOrientation="portrait"
+82-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:72:13-49
+83            android:taskAffinity=""
+83-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:73:13-36
+84            android:windowSoftInputMode="adjustResize" />
+84-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:74:13-55
+85
+86        <!-- Fills pass logins in browsers and apps (Android 8+) -->
+87        <service
+87-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:78:9-90:19
+88            android:name="com.mhrahmankwoshik.passwd.autofill.PasswdAutofillService"
+88-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:79:13-59
+89            android:exported="true"
+89-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:80:13-36
+90            android:label="@string/app_name"
+90-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:81:13-45
+91            android:permission="android.permission.BIND_AUTOFILL_SERVICE" >
+91-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:82:13-74
+92            <intent-filter>
+92-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:84:13-86:29
+93                <action android:name="android.service.autofill.AutofillService" />
+93-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:85:17-83
+93-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:85:25-80
+94            </intent-filter>
+95
+96            <meta-data
+96-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:87:13-89:60
+97                android:name="android.autofill"
+97-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:88:17-48
+98                android:resource="@xml/autofill_service" />
+98-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:89:17-57
+99        </service>
+100
+101        <!-- Receives `pass` output from Termux through our own PendingIntent only -->
+102        <receiver
+102-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:93:9-95:40
+103            android:name="com.mhrahmankwoshik.passwd.termux.TermuxResultReceiver"
+103-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:94:13-56
+104            android:exported="false" />
+104-->/home/rootminusone/AndroidStudioProjects/passwd/app/src/main/AndroidManifest.xml:95:13-37
+105
+106        <provider
+106-->[androidx.emoji2:emoji2:1.3.0] /home/rootminusone/.gradle/caches/8.12/transforms/4b416e7d3e56bfa6514bc8d04ae4ee6f/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+107            android:name="androidx.startup.InitializationProvider"
+107-->[androidx.emoji2:emoji2:1.3.0] /home/rootminusone/.gradle/caches/8.12/transforms/4b416e7d3e56bfa6514bc8d04ae4ee6f/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+108            android:authorities="com.mhrahmankwoshik.passwd.androidx-startup"
+108-->[androidx.emoji2:emoji2:1.3.0] /home/rootminusone/.gradle/caches/8.12/transforms/4b416e7d3e56bfa6514bc8d04ae4ee6f/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+109            android:exported="false" >
+109-->[androidx.emoji2:emoji2:1.3.0] /home/rootminusone/.gradle/caches/8.12/transforms/4b416e7d3e56bfa6514bc8d04ae4ee6f/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
 110            <meta-data
-110-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
-111                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-111-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+110-->[androidx.emoji2:emoji2:1.3.0] /home/rootminusone/.gradle/caches/8.12/transforms/4b416e7d3e56bfa6514bc8d04ae4ee6f/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+111                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+111-->[androidx.emoji2:emoji2:1.3.0] /home/rootminusone/.gradle/caches/8.12/transforms/4b416e7d3e56bfa6514bc8d04ae4ee6f/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
 112                android:value="androidx.startup" />
-112-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
-113        </provider>
-114
-115        <receiver
-115-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
-116            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-116-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
-117            android:directBootAware="false"
-117-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
-118            android:enabled="true"
-118-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
-119            android:exported="true"
-119-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
-120            android:permission="android.permission.DUMP" >
-120-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
-121            <intent-filter>
-121-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
-122                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-122-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
-122-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
-123            </intent-filter>
-124            <intent-filter>
-124-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
-125                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-125-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
-125-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
-126            </intent-filter>
+112-->[androidx.emoji2:emoji2:1.3.0] /home/rootminusone/.gradle/caches/8.12/transforms/4b416e7d3e56bfa6514bc8d04ae4ee6f/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+113            <meta-data
+113-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/rootminusone/.gradle/caches/8.12/transforms/fb3870cdd1ae65b711e16240a7d8d607/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+114                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+114-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/rootminusone/.gradle/caches/8.12/transforms/fb3870cdd1ae65b711e16240a7d8d607/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+115                android:value="androidx.startup" />
+115-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/rootminusone/.gradle/caches/8.12/transforms/fb3870cdd1ae65b711e16240a7d8d607/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+116            <meta-data
+116-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+117                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+117-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+118                android:value="androidx.startup" />
+118-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+119        </provider>
+120
+121        <receiver
+121-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+122            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+122-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+123            android:directBootAware="false"
+123-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+124            android:enabled="true"
+124-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+125            android:exported="true"
+125-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+126            android:permission="android.permission.DUMP" >
+126-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
 127            <intent-filter>
-127-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
-128                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-128-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
-128-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+127-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+128                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+128-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+128-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
 129            </intent-filter>
 130            <intent-filter>
-130-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
-131                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-131-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
-131-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+130-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+131                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+131-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+131-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
 132            </intent-filter>
-133        </receiver>
-134    </application>
-135
-136</manifest>
+133            <intent-filter>
+133-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+134                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+134-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+134-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+135            </intent-filter>
+136            <intent-filter>
+136-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+137                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+137-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+137-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/rootminusone/.gradle/caches/8.12/transforms/f9c5df1b172704ff91955b5d50fc6320/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+138            </intent-filter>
+139        </receiver>
+140    </application>
+141
+142</manifest>

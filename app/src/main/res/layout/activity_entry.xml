@@ -20,6 +20,13 @@
             android:contentDescription="@string/back"
             android:src="@drawable/ic_arrow_back" />
 
+        <include
+            android:id="@+id/icon"
+            layout="@layout/view_entry_icon"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="4dp" />
+
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="wrap_content"

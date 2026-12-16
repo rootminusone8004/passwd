@@ -23,6 +23,20 @@
     <color name="status_amber">#FFC107</color>
     <color name="status_red">#F44336</color>
 
+    <!-- Letter avatars for entries with no app icon, picked by the site's name -->
+    <array name="avatar_colors">
+        <item>#D84315</item>
+        <item>#C62828</item>
+        <item>#AD1457</item>
+        <item>#6A1B9A</item>
+        <item>#4527A0</item>
+        <item>#1565C0</item>
+        <item>#00838F</item>
+        <item>#2E7D32</item>
+        <item>#9E6A00</item>
+        <item>#5D4037</item>
+    </array>
+
     <!-- Sampled from fastlane icon.png so the adaptive icon background matches it exactly -->
     <color name="ic_launcher_background">#E44919</color>
 </resources>

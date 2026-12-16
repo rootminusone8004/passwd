@@ -12,6 +12,11 @@
     <!-- Package visibility for Termux on Android 11+ -->
     <queries>
         <package android:name="com.termux" />
+        <!-- Installed apps' icons beside matching entries (no network: no favicons) -->
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
     </queries>
 
     <application

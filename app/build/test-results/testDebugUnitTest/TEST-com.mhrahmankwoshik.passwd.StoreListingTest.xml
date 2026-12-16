@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.mhrahmankwoshik.passwd.StoreListingTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-11T11:08:32" hostname="rootminusone" time="0.025">
+<testsuite name="com.mhrahmankwoshik.passwd.StoreListingTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-16T09:36:41" hostname="rootminusone" time="0.013">
   <properties/>
-  <testcase name="name and folder" classname="com.mhrahmankwoshik.passwd.StoreListingTest" time="0.008"/>
-  <testcase name="filter matches every word anywhere in the path" classname="com.mhrahmankwoshik.passwd.StoreListingTest" time="0.002"/>
-  <testcase name="parses find output into sorted entry names" classname="com.mhrahmankwoshik.passwd.StoreListingTest" time="0.014"/>
+  <testcase name="name and folder" classname="com.mhrahmankwoshik.passwd.StoreListingTest" time="0.001"/>
+  <testcase name="filter matches every word anywhere in the path" classname="com.mhrahmankwoshik.passwd.StoreListingTest" time="0.001"/>
+  <testcase name="parses find output into sorted entry names" classname="com.mhrahmankwoshik.passwd.StoreListingTest" time="0.009"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

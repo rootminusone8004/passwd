@@ -32,6 +32,9 @@ public final class ActivityEntryBinding implements ViewBinding {
   public final MaterialButton btnStateAction;
 
   @NonNull
+  public final ViewEntryIconBinding icon;
+
+  @NonNull
   public final LinearLayout loadingBox;
 
   @NonNull
@@ -51,13 +54,14 @@ public final class ActivityEntryBinding implements ViewBinding {
 
   private ActivityEntryBinding(@NonNull LinearLayout rootView, @NonNull ImageButton btnBack,
       @NonNull ImageButton btnLock, @NonNull MaterialButton btnStateAction,
-      @NonNull LinearLayout loadingBox, @NonNull RecyclerView rvFields,
-      @NonNull LinearLayout stateBox, @NonNull TextView tvPath, @NonNull TextView tvState,
-      @NonNull TextView tvTitle) {
+      @NonNull ViewEntryIconBinding icon, @NonNull LinearLayout loadingBox,
+      @NonNull RecyclerView rvFields, @NonNull LinearLayout stateBox, @NonNull TextView tvPath,
+      @NonNull TextView tvState, @NonNull TextView tvTitle) {
     this.rootView = rootView;
     this.btnBack = btnBack;
     this.btnLock = btnLock;
     this.btnStateAction = btnStateAction;
+    this.icon = icon;
     this.loadingBox = loadingBox;
     this.rvFields = rvFields;
     this.stateBox = stateBox;
@@ -111,6 +115,13 @@ public final class ActivityEntryBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.icon;
+      View icon = ViewBindings.findChildViewById(rootView, id);
+      if (icon == null) {
+        break missingId;
+      }
+      ViewEntryIconBinding binding_icon = ViewEntryIconBinding.bind(icon);
+
       id = R.id.loadingBox;
       LinearLayout loadingBox = ViewBindings.findChildViewById(rootView, id);
       if (loadingBox == null) {
@@ -148,7 +159,7 @@ public final class ActivityEntryBinding implements ViewBinding {
       }
 
       return new ActivityEntryBinding((LinearLayout) rootView, btnBack, btnLock, btnStateAction,
-          loadingBox, rvFields, stateBox, tvPath, tvState, tvTitle);
+          binding_icon, loadingBox, rvFields, stateBox, tvPath, tvState, tvTitle);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

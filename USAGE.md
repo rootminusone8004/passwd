@@ -66,6 +66,18 @@ Anything else                                → Notes
 
 A `key: value` field is hidden when its key looks secret: *pin*, *cvv*, *password*, *secret*, *token*, *key*, *recovery*, *answer*, and similar.
 
+### Entry icons
+
+Each entry shows an icon. By default it's the icon of an installed app that matches the entry's name (`github.com` → GitHub, `Email/gmail` → Gmail) or an app you've autofilled with that entry. With no match, it shows the first letter in a color picked from the site's name.
+
+To change it, **long-press the entry** in the list, or **tap the icon** at the top of an open entry. You can choose:
+
+- **Icon from a website**: Termux downloads the site's icon with `curl` (`pkg install curl`). On an open entry, the site comes from its `url:` line. Passwd itself still has no internet access; nothing is downloaded unless you ask.
+- **Icon of an installed app**
+- **Image from your phone**
+- **First letter**
+- **Automatic**: back to the default.
+
 ---
 
 ## 4. Autofill in browsers and apps

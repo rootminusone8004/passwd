@@ -78,6 +78,7 @@ animator mtrl_fab_show_motion_spec
 animator mtrl_fab_transformation_sheet_collapse_spec
 animator mtrl_fab_transformation_sheet_expand_spec
 array assume_strong_biometrics_models
+array avatar_colors
 array crypto_fingerprint_fallback_prefixes
 array crypto_fingerprint_fallback_vendors
 array delay_showing_prompt_models
@@ -3213,6 +3214,7 @@ id action_mode_close_button
 id action_text
 id actions
 id activity_chooser_view_content
+id actvOption
 id add
 id alertTitle
 id aligned
@@ -3243,9 +3245,11 @@ id bounce
 id bounceBoth
 id bounceEnd
 id bounceStart
+id boxContainer
 id btnBack
 id btnClose
 id btnCopy
+id btnFill
 id btnGrant
 id btnLock
 id btnRefresh
@@ -3263,6 +3267,7 @@ id cache_measures
 id callMeasure
 id cancel_button
 id carryVelocity
+id cbRemember
 id center
 id centerCrop
 id centerInside
@@ -3342,6 +3347,7 @@ id endToStart
 id enterAlways
 id enterAlwaysCollapsed
 id escape
+id etFilter
 id etPassphrase
 id etSearch
 id etStore
@@ -3399,6 +3405,8 @@ id invisible
 id inward
 id italic
 id item_touch_helper_previous_elevation
+id ivApp
+id ivIcon
 id jumpToEnd
 id jumpToStart
 id labeled
@@ -3412,7 +3420,9 @@ id linear
 id listMode
 id list_item
 id loadingBox
+id lvApps
 id m3_side_sheet
+id mappingPanel
 id marquee
 id masked
 id match_constraint
@@ -3544,6 +3554,7 @@ id rowAutofill
 id rowChangePassphrase
 id rowClipboard
 id rowForget
+id rowRemembered
 id row_index_key
 id rvEntries
 id rvFields
@@ -3663,8 +3674,11 @@ id transition_position
 id transition_scene_layoutid_cache
 id transition_transform
 id triangle
+id tvApp
 id tvAutoLock
 id tvAutofill
+id tvBox
+id tvBoxHint
 id tvClipboard
 id tvCommand
 id tvCount
@@ -3674,9 +3688,11 @@ id tvLabel
 id tvListLabel
 id tvLoading
 id tvLockMessage
+id tvMappingTitle
 id tvName
 id tvPassphraseResult
 id tvPath
+id tvRemembered
 id tvState
 id tvStatus
 id tvStoreResult
@@ -3847,9 +3863,12 @@ layout design_navigation_menu
 layout design_navigation_menu_item
 layout design_text_input_end_icon
 layout design_text_input_start_icon
+layout dialog_app_picker
 layout fingerprint_dialog_layout
 layout ime_base_split_test_activity
 layout ime_secondary_split_test_activity
+layout item_app_choice
+layout item_box_mapping
 layout item_entry
 layout item_field
 layout m3_alert_dialog
@@ -3914,6 +3933,7 @@ layout select_dialog_multichoice_material
 layout select_dialog_singlechoice_material
 layout support_simple_spinner_dropdown_item
 layout view_command_row
+layout view_entry_icon
 layout view_status_chip
 mipmap ic_launcher
 mipmap ic_launcher_foreground
@@ -3949,6 +3969,9 @@ string abc_toolbar_collapse_description
 string androidx_startup
 string app_name
 string appbar_scrolling_view_behavior
+string autofill_fill
+string autofill_leave_empty
+string autofill_mapping_hint
 string autofill_title
 string back
 string bottom_sheet_behavior
@@ -3998,7 +4021,10 @@ string generic_error_no_device_credential
 string generic_error_no_keyguard
 string generic_error_user_canceled
 string hide_bottom_view_on_scroll_behavior
+string icon_change
 string icon_content_description
+string icon_search_apps
+string icon_website_hint
 string immediately
 string item_view_role_description
 string lock
@@ -4135,6 +4161,8 @@ string settings_clipboard_hint
 string settings_forget
 string settings_forget_confirm
 string settings_forget_hint
+string settings_remembered
+string settings_remembered_hint
 string settings_store
 string setup_get_termux
 string setup_grant

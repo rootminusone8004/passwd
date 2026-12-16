@@ -2,6 +2,13 @@
 
 All notable changes to the **Passwd** project will be documented in this file.
 
+## [1.2.0] - 2026-12-16
+### Added
+- **Entry icons**:
+  - Every entry shows the icon of a matching installed app: by package name, by the site it's named after (`Web/github.com/alice` → GitHub), by its name (`Email/gmail` → Gmail), or by the app you autofilled with it. With no match it shows a colored letter.
+  - Long-press an entry, or tap the icon on an open entry, to pick an installed app's icon, an image from your phone, the first letter, or automatic.
+  - **Icon from a website**: Termux downloads the site's icon with `curl`, only when you ask. On an open entry the site comes from its `url:` line. Passwd itself still has no internet permission.
+
 ## [1.1.0] - 2026-12-16
 ### Added
 - **Remembered logins for autofill**:

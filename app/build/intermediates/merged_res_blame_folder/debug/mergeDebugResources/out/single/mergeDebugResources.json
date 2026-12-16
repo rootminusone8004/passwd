@@ -1,55 +1,31 @@
 [
     {
-        "merged": "com.mhrahmankwoshik.passwd.app-debug-37:/layout_autofill_item.xml.flat",
-        "source": "com.mhrahmankwoshik.passwd.app-main-39:/layout/autofill_item.xml"
-    },
-    {
-        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/drawable_bg_rounded_card.xml.flat",
-        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/drawable/bg_rounded_card.xml"
-    },
-    {
-        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/mipmap_ic_launcher.xml.flat",
-        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/mipmap/ic_launcher.xml"
-    },
-    {
         "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/layout_activity_setup.xml.flat",
         "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/layout/activity_setup.xml"
-    },
-    {
-        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/mipmap-xhdpi_ic_launcher.png.flat",
-        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/mipmap-xhdpi/ic_launcher.png"
     },
     {
         "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/layout_activity_settings.xml.flat",
         "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/layout/activity_settings.xml"
     },
     {
-        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/mipmap-anydpi-v26/ic_launcher.xml"
-    },
-    {
         "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/layout_view_status_chip.xml.flat",
         "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/layout/view_status_chip.xml"
-    },
-    {
-        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/drawable_bg_pill.xml.flat",
-        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/drawable/bg_pill.xml"
     },
     {
         "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/mipmap-xxhdpi_ic_launcher_round.png.flat",
         "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/mipmap-xxhdpi/ic_launcher_round.png"
     },
     {
-        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/drawable_ic_refresh.xml.flat",
-        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/drawable/ic_refresh.xml"
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/drawable_bg_pill.xml.flat",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/drawable/bg_pill.xml"
     },
     {
         "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/mipmap-xxxhdpi_ic_launcher.png.flat",
         "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/mipmap-xxxhdpi/ic_launcher.png"
     },
     {
-        "merged": "com.mhrahmankwoshik.passwd.app-debug-37:/xml_autofill_service.xml.flat",
-        "source": "com.mhrahmankwoshik.passwd.app-main-39:/xml/autofill_service.xml"
+        "merged": "com.mhrahmankwoshik.passwd.app-debug-37:/layout_item_entry.xml.flat",
+        "source": "com.mhrahmankwoshik.passwd.app-main-39:/layout/item_entry.xml"
     },
     {
         "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/drawable_ic_visibility_off.xml.flat",
@@ -84,32 +60,16 @@
         "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/mipmap-hdpi/ic_launcher_round.png"
     },
     {
-        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/mipmap_ic_launcher_round.xml.flat",
-        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/mipmap/ic_launcher_round.xml"
+        "merged": "com.mhrahmankwoshik.passwd.app-debug-37:/layout_item_app_choice.xml.flat",
+        "source": "com.mhrahmankwoshik.passwd.app-main-39:/layout/item_app_choice.xml"
     },
     {
         "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/drawable_ic_search.xml.flat",
         "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/drawable/ic_search.xml"
     },
     {
-        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/drawable_ic_fingerprint.xml.flat",
-        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/drawable/ic_fingerprint.xml"
-    },
-    {
-        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/drawable_ic_key.xml.flat",
-        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/drawable/ic_key.xml"
-    },
-    {
-        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/layout_activity_lock.xml.flat",
-        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/layout/activity_lock.xml"
-    },
-    {
         "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/mipmap-xhdpi_ic_launcher_round.png.flat",
         "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/mipmap-xhdpi/ic_launcher_round.png"
-    },
-    {
-        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/drawable_ic_content_copy.xml.flat",
-        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/drawable/ic_content_copy.xml"
     },
     {
         "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/mipmap-xxhdpi_ic_launcher.png.flat",
@@ -120,16 +80,8 @@
         "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/drawable/ic_lock.xml"
     },
     {
-        "merged": "com.mhrahmankwoshik.passwd.app-debug-37:/layout_activity_settings.xml.flat",
-        "source": "com.mhrahmankwoshik.passwd.app-main-39:/layout/activity_settings.xml"
-    },
-    {
         "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
         "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/mipmap-xxxhdpi/ic_launcher_foreground.png"
-    },
-    {
-        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/mipmap-hdpi_ic_launcher.png.flat",
-        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/mipmap-hdpi/ic_launcher.png"
     },
     {
         "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/layout_item_entry.xml.flat",
@@ -140,8 +92,8 @@
         "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/mipmap-xhdpi/ic_launcher_foreground.png"
     },
     {
-        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/layout_activity_entries.xml.flat",
-        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/layout/activity_entries.xml"
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/layout_item_box_mapping.xml.flat",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/layout/item_box_mapping.xml"
     },
     {
         "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/drawable_ic_arrow_back.xml.flat",
@@ -156,12 +108,8 @@
         "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/drawable/ic_visibility.xml"
     },
     {
-        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
-        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/mipmap-xxxhdpi/ic_launcher_round.png"
-    },
-    {
-        "merged": "com.mhrahmankwoshik.passwd.app-debug-37:/layout_activity_autofill.xml.flat",
-        "source": "com.mhrahmankwoshik.passwd.app-main-39:/layout/activity_autofill.xml"
+        "merged": "com.mhrahmankwoshik.passwd.app-debug-37:/layout_dialog_app_picker.xml.flat",
+        "source": "com.mhrahmankwoshik.passwd.app-main-39:/layout/dialog_app_picker.xml"
     },
     {
         "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/mipmap-hdpi_ic_launcher_foreground.png.flat",
@@ -170,6 +118,78 @@
     {
         "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/drawable_ic_terminal.xml.flat",
         "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/drawable/ic_terminal.xml"
+    },
+    {
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/drawable_bg_rounded_card.xml.flat",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/drawable/bg_rounded_card.xml"
+    },
+    {
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/xml_autofill_service.xml.flat",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/xml/autofill_service.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.passwd.app-debug-37:/layout_activity_entry.xml.flat",
+        "source": "com.mhrahmankwoshik.passwd.app-main-39:/layout/activity_entry.xml"
+    },
+    {
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/mipmap_ic_launcher.xml.flat",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/mipmap/ic_launcher.xml"
+    },
+    {
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/drawable_ic_refresh.xml.flat",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/drawable/ic_refresh.xml"
+    },
+    {
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/layout_activity_autofill.xml.flat",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/layout/activity_autofill.xml"
+    },
+    {
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/mipmap_ic_launcher_round.xml.flat",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/mipmap/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/drawable_ic_fingerprint.xml.flat",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/drawable/ic_fingerprint.xml"
+    },
+    {
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/drawable_ic_key.xml.flat",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/drawable/ic_key.xml"
+    },
+    {
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/layout_activity_lock.xml.flat",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/layout/activity_lock.xml"
+    },
+    {
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/drawable_ic_content_copy.xml.flat",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/drawable/ic_content_copy.xml"
+    },
+    {
+        "merged": "com.mhrahmankwoshik.passwd.app-debug-37:/layout_view_entry_icon.xml.flat",
+        "source": "com.mhrahmankwoshik.passwd.app-main-39:/layout/view_entry_icon.xml"
+    },
+    {
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/layout_autofill_item.xml.flat",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/layout/autofill_item.xml"
+    },
+    {
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/layout_activity_entries.xml.flat",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/layout/activity_entries.xml"
+    },
+    {
+        "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-main-39:/mipmap-xxxhdpi/ic_launcher_round.png"
     },
     {
         "merged": "/home/rootminusone/.gradle/daemon/8.12/com.mhrahmankwoshik.passwd.app-debug-37:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",

@@ -8,6 +8,7 @@ import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.mhrahmankwoshik.passwd.R
 import com.mhrahmankwoshik.passwd.databinding.ActivityEntriesBinding
+import com.mhrahmankwoshik.passwd.icons.EntryIcons
 import com.mhrahmankwoshik.passwd.pass.PassClient
 import com.mhrahmankwoshik.passwd.pass.PassResult
 import com.mhrahmankwoshik.passwd.pass.StoreListing
@@ -22,8 +23,12 @@ class EntriesActivity : SecureActivity() {
 
     private lateinit var binding: ActivityEntriesBinding
     private lateinit var pass: PassClient
-    private val adapter = EntriesAdapter { entry ->
-        startActivity(Intent(this, EntryActivity::class.java).putExtra(EntryActivity.EXTRA_ENTRY, entry))
+    private val icons by lazy { EntryIcons.get(this) }
+    private val iconPicker: IconPicker = IconPicker(this) { adapter.refreshIcons() }
+    private val adapter: EntriesAdapter by lazy {
+        EntriesAdapter(icons, onLongClick = { entry -> iconPicker.show(entry) }) { entry ->
+            startActivity(Intent(this, EntryActivity::class.java).putExtra(EntryActivity.EXTRA_ENTRY, entry))
+        }
     }
     private var loadJob: Job? = null
 
@@ -46,6 +51,8 @@ class EntriesActivity : SecureActivity() {
 
     override fun onResume() {
         super.onResume()
+        // Icons may have been changed on an entry's screen, or apps installed meanwhile.
+        lifecycleScope.launch { icons.load(); adapter.refreshIcons() }
         // The store path may have changed in Settings, which drops the cached list.
         if (Session.isUnlocked && Session.entries == null && loadJob?.isActive != true) load()
     }
